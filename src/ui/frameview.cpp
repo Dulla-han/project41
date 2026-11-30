@@ -40,14 +40,50 @@ void FrameView::paintEvent(QPaintEvent *) {
             imageSize.height());
 
         painter.drawImage(imageRect, image);
+
+        auto drawGhost = [&](const QImage &source, const QColor &color, double opacity) {
+            if (source.isNull() || opacity <= 0.0) {
+                return;
+            }
+
+            QImage ghost = source.scaled(
+                imageRect.size(),
+                Qt::IgnoreAspectRatio,
+                Qt::SmoothTransformation)
+            .convertToFormat(QImage::Format_Grayscale8)
+            .convertToFormat(QImage::Format_RGB32);
+
+            {
+                QPainter tintPainter(&ghost);
+
+                tintPainter.setCompositionMode(QPainter::CompositionMode_Multiply);
+
+                tintPainter.fillRect(ghost.rect(), color);
+            }
+
+            painter.save();
+            painter.setOpacity(opacity);
+            painter.drawImage(imageRect, ghost);
+            painter.restore();
+        };
+
+        drawGhost(previousImage, QColor(0, 255, 0), 0.5 * (1.0 - onionBalance));
+        drawGhost(nextImage, QColor(255, 0, 0), 0.5 * onionBalance);
     }
 
     painter.setPen(Qt::gray);
     painter.drawRect(frameRect.adjusted(0,0,-1,-1));
 }
 
-void FrameView::setImage(const QImage &newImage)
+void FrameView::setImage(const QImage &newImage,
+                         const QImage &previous, const QImage &next,
+                         double balance)
 {
     image = newImage;
+    previousImage = previous;
+    nextImage = next;
+
+    onionBalance = qBound(0.0, balance, 1.0);
+
     update();
 }

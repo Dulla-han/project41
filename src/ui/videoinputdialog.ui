@@ -103,13 +103,27 @@
       </widget>
      </item>
      <item>
-      <widget class="QSpinBox" name="keepEverySpinBox">
-       <property name="minimum">
-        <number>1</number>
-       </property>
-       <property name="maximum">
-        <number>16</number>
-       </property>
+      <widget class="QComboBox" name="keepEveryComboBox">
+       <item>
+        <property name="text">
+         <string>2</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>4</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>8</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>16</string>
+        </property>
+       </item>
       </widget>
      </item>
      <item>

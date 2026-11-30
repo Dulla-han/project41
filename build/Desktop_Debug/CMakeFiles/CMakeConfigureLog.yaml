@@ -27,6 +27,7 @@ events:
       - "/home/dullahan/bin/"
       - "/usr/local/bin/"
       - "/usr/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
       - "/bin/"
     found: "/usr/bin/uname"
     search_context:
@@ -37,13 +38,15 @@ events:
         - "/home/dullahan/bin"
         - "/usr/local/bin"
         - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
+        - "/usr/bin"
   -
     kind: "message-v1"
     backtrace:
       - "/usr/share/cmake/Modules/CMakeDetermineSystem.cmake:212 (message)"
       - "CMakeLists.txt:3 (project)"
     message: |
-      The system is: Linux - 7.2.11-200.fc44.x86_64 - x86_64
+      The system is: Linux - 7.3.4-300.fc45.x86_64 - x86_64
   -
     kind: "find-v1"
     backtrace:
@@ -77,6 +80,8 @@ events:
         - "/home/dullahan/bin"
         - "/usr/local/bin"
         - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
+        - "/usr/bin"
   -
     kind: "message-v1"
     backtrace:
@@ -97,7 +102,7 @@ events:
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
       
       The CXX compiler identification is GNU, found in:
-        /run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/4.3.0/CompilerIdCXX/a.out
+        /home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/4.3.0/CompilerIdCXX/a.out
       
   -
     kind: "find-v1"
@@ -123,6 +128,7 @@ events:
       - "/home/dullahan/.local/bin/"
       - "/home/dullahan/bin/"
       - "/usr/local/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
     found: "/usr/bin/ar"
     search_context:
       CMAKE_PREFIX_PATH:
@@ -131,6 +137,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
   -
     kind: "find-v1"
@@ -156,6 +164,7 @@ events:
       - "/home/dullahan/.local/bin/"
       - "/home/dullahan/bin/"
       - "/usr/local/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
     found: "/usr/bin/ranlib"
     search_context:
       CMAKE_PREFIX_PATH:
@@ -164,6 +173,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
   -
     kind: "find-v1"
@@ -189,6 +200,7 @@ events:
       - "/home/dullahan/.local/bin/"
       - "/home/dullahan/bin/"
       - "/usr/local/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
     found: "/usr/bin/strip"
     search_context:
       CMAKE_PREFIX_PATH:
@@ -197,6 +209,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
   -
     kind: "find-v1"
@@ -222,6 +236,7 @@ events:
       - "/home/dullahan/.local/bin/"
       - "/home/dullahan/bin/"
       - "/usr/local/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
     found: "/usr/bin/ld"
     search_context:
       CMAKE_PREFIX_PATH:
@@ -230,6 +245,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
   -
     kind: "find-v1"
@@ -255,6 +272,7 @@ events:
       - "/home/dullahan/.local/bin/"
       - "/home/dullahan/bin/"
       - "/usr/local/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
     found: "/usr/bin/nm"
     search_context:
       CMAKE_PREFIX_PATH:
@@ -263,6 +281,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
   -
     kind: "find-v1"
@@ -288,6 +308,7 @@ events:
       - "/home/dullahan/.local/bin/"
       - "/home/dullahan/bin/"
       - "/usr/local/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
     found: "/usr/bin/objdump"
     search_context:
       CMAKE_PREFIX_PATH:
@@ -296,6 +317,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
   -
     kind: "find-v1"
@@ -321,6 +344,7 @@ events:
       - "/home/dullahan/.local/bin/"
       - "/home/dullahan/bin/"
       - "/usr/local/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
     found: "/usr/bin/objcopy"
     search_context:
       CMAKE_PREFIX_PATH:
@@ -329,6 +353,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
   -
     kind: "find-v1"
@@ -354,6 +380,7 @@ events:
       - "/home/dullahan/.local/bin/"
       - "/home/dullahan/bin/"
       - "/usr/local/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
     found: "/usr/bin/readelf"
     search_context:
       CMAKE_PREFIX_PATH:
@@ -362,6 +389,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
   -
     kind: "find-v1"
@@ -387,11 +416,13 @@ events:
       - "/home/dullahan/.local/bin/"
       - "/home/dullahan/bin/"
       - "/usr/local/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
     searched_directories:
       - "/usr/bin/dlltool"
       - "/home/dullahan/.local/bin/dlltool"
       - "/home/dullahan/bin/dlltool"
       - "/usr/local/bin/dlltool"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/dlltool"
     found: false
     search_context:
       CMAKE_PREFIX_PATH:
@@ -400,6 +431,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
   -
     kind: "find-v1"
@@ -425,6 +458,7 @@ events:
       - "/home/dullahan/.local/bin/"
       - "/home/dullahan/bin/"
       - "/usr/local/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
     found: "/usr/bin/addr2line"
     search_context:
       CMAKE_PREFIX_PATH:
@@ -433,6 +467,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
   -
     kind: "find-v1"
@@ -458,11 +494,13 @@ events:
       - "/home/dullahan/.local/bin/"
       - "/home/dullahan/bin/"
       - "/usr/local/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
     searched_directories:
       - "/usr/bin/tapi"
       - "/home/dullahan/.local/bin/tapi"
       - "/home/dullahan/bin/tapi"
       - "/usr/local/bin/tapi"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/tapi"
     found: false
     search_context:
       CMAKE_PREFIX_PATH:
@@ -471,6 +509,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
   -
     kind: "find-v1"
@@ -499,19 +539,23 @@ events:
       - "/home/dullahan/.local/bin/"
       - "/home/dullahan/bin/"
       - "/usr/local/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
     searched_directories:
       - "/usr/bin/gcc-ar-16.2"
       - "/home/dullahan/.local/bin/gcc-ar-16.2"
       - "/home/dullahan/bin/gcc-ar-16.2"
       - "/usr/local/bin/gcc-ar-16.2"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/gcc-ar-16.2"
       - "/usr/bin/gcc-ar-16"
       - "/home/dullahan/.local/bin/gcc-ar-16"
       - "/home/dullahan/bin/gcc-ar-16"
       - "/usr/local/bin/gcc-ar-16"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/gcc-ar-16"
       - "/usr/bin/gcc-ar16"
       - "/home/dullahan/.local/bin/gcc-ar16"
       - "/home/dullahan/bin/gcc-ar16"
       - "/usr/local/bin/gcc-ar16"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/gcc-ar16"
     found: "/usr/bin/gcc-ar"
     search_context:
       CMAKE_PREFIX_PATH:
@@ -520,6 +564,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
   -
     kind: "find-v1"
@@ -548,19 +594,23 @@ events:
       - "/home/dullahan/.local/bin/"
       - "/home/dullahan/bin/"
       - "/usr/local/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
     searched_directories:
       - "/usr/bin/gcc-ranlib-16.2"
       - "/home/dullahan/.local/bin/gcc-ranlib-16.2"
       - "/home/dullahan/bin/gcc-ranlib-16.2"
       - "/usr/local/bin/gcc-ranlib-16.2"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/gcc-ranlib-16.2"
       - "/usr/bin/gcc-ranlib-16"
       - "/home/dullahan/.local/bin/gcc-ranlib-16"
       - "/home/dullahan/bin/gcc-ranlib-16"
       - "/usr/local/bin/gcc-ranlib-16"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/gcc-ranlib-16"
       - "/usr/bin/gcc-ranlib16"
       - "/home/dullahan/.local/bin/gcc-ranlib16"
       - "/home/dullahan/bin/gcc-ranlib16"
       - "/usr/local/bin/gcc-ranlib16"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/gcc-ranlib16"
     found: "/usr/bin/gcc-ranlib"
     search_context:
       CMAKE_PREFIX_PATH:
@@ -569,6 +619,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
   -
     kind: "try_compile-v1"
@@ -579,8 +631,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/CMakeScratch/TryCompile-VZzXa1"
-      binary: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/CMakeScratch/TryCompile-VZzXa1"
+      source: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/CMakeScratch/TryCompile-DP4fs5"
+      binary: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/CMakeScratch/TryCompile-DP4fs5"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -591,23 +643,23 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/CMakeScratch/TryCompile-VZzXa1'
+        Change Dir: '/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/CMakeScratch/TryCompile-DP4fs5'
         
-        Run Build Command(s): /usr/bin/ninja -v cmTC_c5e7e
-        [1/2] /usr/bin/g++   -v -o CMakeFiles/cmTC_c5e7e.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        Run Build Command(s): /usr/bin/ninja -v cmTC_81af5
+        [1/2] /usr/bin/g++   -v -o CMakeFiles/cmTC_81af5.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp
         Using built-in specs.
         COLLECT_GCC=/usr/bin/g++
         OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
         OFFLOAD_TARGET_DEFAULT=1
         Target: x86_64-redhat-linux
-        Configured with: ../configure --enable-bootstrap --enable-languages=c,c++,fortran,objc,obj-c++,ada,go,d,m2,cobol,algol68,lto --prefix=/usr --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://bugzilla.redhat.com/ --enable-shared --enable-threads=posix --enable-checking=release --enable-multilib --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-gcc-major-version-only --enable-libstdcxx-backtrace --with-libstdcxx-zoneinfo=/usr/share/zoneinfo --with-linker-hash-style=gnu --enable-plugin --enable-initfini-array --with-isl=/builddir/build/BUILD/gcc-16.2.1-build/gcc-16.2.1-20260819/obj-x86_64-redhat-linux/isl-install --enable-offload-targets=nvptx-none,amdgcn-amdhsa --enable-offload-defaulted --without-cuda-driver --enable-gnu-indirect-function --enable-cet --with-tune=generic --with-tls=gnu2 --with-arch_32=i686 --build=x86_64-redhat-linux --with-build-config=bootstrap-lto --enable-link-serialization=1 --disable-libssp
+        Configured with: ../configure --enable-bootstrap --enable-languages=c,c++,fortran,objc,obj-c++,ada,go,d,m2,cobol,algol68,lto --prefix=/usr --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://bugzilla.redhat.com/ --enable-shared --enable-threads=posix --enable-checking=release --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-gcc-major-version-only --enable-plugin --enable-initfini-array --enable-libstdcxx-backtrace --with-libstdcxx-zoneinfo=/usr/share/zoneinfo --with-isl=/builddir/build/BUILD/gcc-16.2.1-build/gcc-16.2.1-20261029/obj-x86_64-redhat-linux/isl-install --enable-gnu-indirect-function --enable-multilib --with-linker-hash-style=gnu --enable-offload-targets=nvptx-none,amdgcn-amdhsa --enable-offload-defaulted --without-cuda-driver --enable-cet --with-tune=generic --with-tls=gnu2 --with-arch_32=i686 --build=x86_64-redhat-linux --with-build-config=bootstrap-lto --enable-link-serialization=1 --disable-libssp
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
-        gcc version 16.2.1 20260819 (Red Hat 16.2.1-2) (GCC) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c5e7e.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_c5e7e.dir/'
-         /usr/libexec/gcc/x86_64-redhat-linux/16/cc1plus -quiet -v -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_c5e7e.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -mtls-dialect=gnu2 -version -o /tmp/ccqY7X4c.s
-        GNU C++20 (GCC) version 16.2.1 20260819 (Red Hat 16.2.1-2) (x86_64-redhat-linux)
-        	compiled by GNU C version 16.2.1 20260819 (Red Hat 16.2.1-2), GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.4.1, isl version isl-0.24-GMP
+        gcc version 16.2.1 20261029 (Red Hat 16.2.1-3) (GCC) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_81af5.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_81af5.dir/'
+         /usr/libexec/gcc/x86_64-redhat-linux/16/cc1plus -quiet -v -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_81af5.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -mtls-dialect=gnu2 -version -o /tmp/cckOvoqq.s
+        GNU C++20 (GCC) version 16.2.1 20261029 (Red Hat 16.2.1-3) (x86_64-redhat-linux)
+        	compiled by GNU C version 16.2.1 20261029 (Red Hat 16.2.1-3), GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.4.1, isl version isl-0.24-GMP
         
         GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
         ignoring nonexistent directory "/usr/lib/gcc/x86_64-redhat-linux/16/include-fixed"
@@ -621,32 +673,32 @@ events:
          /usr/local/include
          /usr/include
         End of search list.
-        Compiler executable checksum: 65ab9aa42e0ee60985a3e473fe6610c4
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c5e7e.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_c5e7e.dir/'
-         as -v --64 -o CMakeFiles/cmTC_c5e7e.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccqY7X4c.s
-        GNU assembler version 2.46.1 (x86_64-redhat-linux) using BFD version version 2.46.1-1.fc44
+        Compiler executable checksum: c288b44cad67f1d4dc6ec5eb0626ea54
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_81af5.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_81af5.dir/'
+         as -v --64 -o CMakeFiles/cmTC_81af5.dir/CMakeCXXCompilerABI.cpp.o /tmp/cckOvoqq.s
+        GNU assembler version 2.47 (x86_64-redhat-linux) using BFD version version 2.47.20260726
         COMPILER_PATH=/usr/libexec/gcc/x86_64-redhat-linux/16/:/usr/libexec/gcc/x86_64-redhat-linux/16/:/usr/libexec/gcc/x86_64-redhat-linux/:/usr/lib/gcc/x86_64-redhat-linux/16/:/usr/lib/gcc/x86_64-redhat-linux/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-redhat-linux/16/:/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/usr/lib/gcc/x86_64-redhat-linux/16/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c5e7e.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_c5e7e.dir/CMakeCXXCompilerABI.cpp.'
-        [2/2] : && /usr/bin/g++  -v -Wl,-v CMakeFiles/cmTC_c5e7e.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_c5e7e   && :
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_81af5.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_81af5.dir/CMakeCXXCompilerABI.cpp.'
+        [2/2] : && /usr/bin/g++  -v -Wl,-v CMakeFiles/cmTC_81af5.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_81af5   && :
         Using built-in specs.
         COLLECT_GCC=/usr/bin/g++
         COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-redhat-linux/16/lto-wrapper
         OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
         OFFLOAD_TARGET_DEFAULT=1
         Target: x86_64-redhat-linux
-        Configured with: ../configure --enable-bootstrap --enable-languages=c,c++,fortran,objc,obj-c++,ada,go,d,m2,cobol,algol68,lto --prefix=/usr --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://bugzilla.redhat.com/ --enable-shared --enable-threads=posix --enable-checking=release --enable-multilib --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-gcc-major-version-only --enable-libstdcxx-backtrace --with-libstdcxx-zoneinfo=/usr/share/zoneinfo --with-linker-hash-style=gnu --enable-plugin --enable-initfini-array --with-isl=/builddir/build/BUILD/gcc-16.2.1-build/gcc-16.2.1-20260819/obj-x86_64-redhat-linux/isl-install --enable-offload-targets=nvptx-none,amdgcn-amdhsa --enable-offload-defaulted --without-cuda-driver --enable-gnu-indirect-function --enable-cet --with-tune=generic --with-tls=gnu2 --with-arch_32=i686 --build=x86_64-redhat-linux --with-build-config=bootstrap-lto --enable-link-serialization=1 --disable-libssp
+        Configured with: ../configure --enable-bootstrap --enable-languages=c,c++,fortran,objc,obj-c++,ada,go,d,m2,cobol,algol68,lto --prefix=/usr --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://bugzilla.redhat.com/ --enable-shared --enable-threads=posix --enable-checking=release --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-gcc-major-version-only --enable-plugin --enable-initfini-array --enable-libstdcxx-backtrace --with-libstdcxx-zoneinfo=/usr/share/zoneinfo --with-isl=/builddir/build/BUILD/gcc-16.2.1-build/gcc-16.2.1-20261029/obj-x86_64-redhat-linux/isl-install --enable-gnu-indirect-function --enable-multilib --with-linker-hash-style=gnu --enable-offload-targets=nvptx-none,amdgcn-amdhsa --enable-offload-defaulted --without-cuda-driver --enable-cet --with-tune=generic --with-tls=gnu2 --with-arch_32=i686 --build=x86_64-redhat-linux --with-build-config=bootstrap-lto --enable-link-serialization=1 --disable-libssp
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
-        gcc version 16.2.1 20260819 (Red Hat 16.2.1-2) (GCC) 
+        gcc version 16.2.1 20261029 (Red Hat 16.2.1-3) (GCC) 
         COMPILER_PATH=/usr/libexec/gcc/x86_64-redhat-linux/16/:/usr/libexec/gcc/x86_64-redhat-linux/16/:/usr/libexec/gcc/x86_64-redhat-linux/:/usr/lib/gcc/x86_64-redhat-linux/16/:/usr/lib/gcc/x86_64-redhat-linux/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-redhat-linux/16/:/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/usr/lib/gcc/x86_64-redhat-linux/16/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_c5e7e' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'cmTC_c5e7e.'
-         /usr/libexec/gcc/x86_64-redhat-linux/16/collect2 -plugin /usr/libexec/gcc/x86_64-redhat-linux/16/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-redhat-linux/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccF8PbS4.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --no-add-needed --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_c5e7e /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crt1.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crti.o /usr/lib/gcc/x86_64-redhat-linux/16/crtbegin.o -L/usr/lib/gcc/x86_64-redhat-linux/16 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_c5e7e.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-redhat-linux/16/crtend.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crtn.o
-        collect2 version 16.2.1 20260819 (Red Hat 16.2.1-2)
-        /usr/bin/ld -plugin /usr/libexec/gcc/x86_64-redhat-linux/16/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-redhat-linux/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccF8PbS4.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --no-add-needed --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_c5e7e /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crt1.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crti.o /usr/lib/gcc/x86_64-redhat-linux/16/crtbegin.o -L/usr/lib/gcc/x86_64-redhat-linux/16 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_c5e7e.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-redhat-linux/16/crtend.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crtn.o
-        GNU ld version 2.46.1-1.fc44
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_c5e7e' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'cmTC_c5e7e.'
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_81af5' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'cmTC_81af5.'
+         /usr/libexec/gcc/x86_64-redhat-linux/16/collect2 -plugin /usr/libexec/gcc/x86_64-redhat-linux/16/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-redhat-linux/16/lto-wrapper -plugin-opt=-fresolution=/tmp/cc7OJMcL.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --no-add-needed --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_81af5 /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crt1.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crti.o /usr/lib/gcc/x86_64-redhat-linux/16/crtbegin.o -L/usr/lib/gcc/x86_64-redhat-linux/16 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_81af5.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-redhat-linux/16/crtend.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crtn.o
+        collect2 version 16.2.1 20261029 (Red Hat 16.2.1-3)
+        /usr/bin/ld -plugin /usr/libexec/gcc/x86_64-redhat-linux/16/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-redhat-linux/16/lto-wrapper -plugin-opt=-fresolution=/tmp/cc7OJMcL.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --no-add-needed --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_81af5 /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crt1.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crti.o /usr/lib/gcc/x86_64-redhat-linux/16/crtbegin.o -L/usr/lib/gcc/x86_64-redhat-linux/16 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_81af5.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-redhat-linux/16/crtend.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crtn.o
+        GNU ld version 2.47.20260726
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_81af5' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'cmTC_81af5.'
         
       exitCode: 0
   -
@@ -685,23 +737,23 @@ events:
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
-        ignore line: [Change Dir: '/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/CMakeScratch/TryCompile-VZzXa1']
+        ignore line: [Change Dir: '/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/CMakeScratch/TryCompile-DP4fs5']
         ignore line: []
-        ignore line: [Run Build Command(s): /usr/bin/ninja -v cmTC_c5e7e]
-        ignore line: [[1/2] /usr/bin/g++   -v -o CMakeFiles/cmTC_c5e7e.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Run Build Command(s): /usr/bin/ninja -v cmTC_81af5]
+        ignore line: [[1/2] /usr/bin/g++   -v -o CMakeFiles/cmTC_81af5.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/g++]
         ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
         ignore line: [OFFLOAD_TARGET_DEFAULT=1]
         ignore line: [Target: x86_64-redhat-linux]
-        ignore line: [Configured with: ../configure --enable-bootstrap --enable-languages=c c++ fortran objc obj-c++ ada go d m2 cobol algol68 lto --prefix=/usr --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://bugzilla.redhat.com/ --enable-shared --enable-threads=posix --enable-checking=release --enable-multilib --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-gcc-major-version-only --enable-libstdcxx-backtrace --with-libstdcxx-zoneinfo=/usr/share/zoneinfo --with-linker-hash-style=gnu --enable-plugin --enable-initfini-array --with-isl=/builddir/build/BUILD/gcc-16.2.1-build/gcc-16.2.1-20260819/obj-x86_64-redhat-linux/isl-install --enable-offload-targets=nvptx-none amdgcn-amdhsa --enable-offload-defaulted --without-cuda-driver --enable-gnu-indirect-function --enable-cet --with-tune=generic --with-tls=gnu2 --with-arch_32=i686 --build=x86_64-redhat-linux --with-build-config=bootstrap-lto --enable-link-serialization=1 --disable-libssp]
+        ignore line: [Configured with: ../configure --enable-bootstrap --enable-languages=c c++ fortran objc obj-c++ ada go d m2 cobol algol68 lto --prefix=/usr --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://bugzilla.redhat.com/ --enable-shared --enable-threads=posix --enable-checking=release --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-gcc-major-version-only --enable-plugin --enable-initfini-array --enable-libstdcxx-backtrace --with-libstdcxx-zoneinfo=/usr/share/zoneinfo --with-isl=/builddir/build/BUILD/gcc-16.2.1-build/gcc-16.2.1-20261029/obj-x86_64-redhat-linux/isl-install --enable-gnu-indirect-function --enable-multilib --with-linker-hash-style=gnu --enable-offload-targets=nvptx-none amdgcn-amdhsa --enable-offload-defaulted --without-cuda-driver --enable-cet --with-tune=generic --with-tls=gnu2 --with-arch_32=i686 --build=x86_64-redhat-linux --with-build-config=bootstrap-lto --enable-link-serialization=1 --disable-libssp]
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
-        ignore line: [gcc version 16.2.1 20260819 (Red Hat 16.2.1-2) (GCC) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c5e7e.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_c5e7e.dir/']
-        ignore line: [ /usr/libexec/gcc/x86_64-redhat-linux/16/cc1plus -quiet -v -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_c5e7e.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -mtls-dialect=gnu2 -version -o /tmp/ccqY7X4c.s]
-        ignore line: [GNU C++20 (GCC) version 16.2.1 20260819 (Red Hat 16.2.1-2) (x86_64-redhat-linux)]
-        ignore line: [	compiled by GNU C version 16.2.1 20260819 (Red Hat 16.2.1-2)  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.4.1  isl version isl-0.24-GMP]
+        ignore line: [gcc version 16.2.1 20261029 (Red Hat 16.2.1-3) (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_81af5.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_81af5.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-redhat-linux/16/cc1plus -quiet -v -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_81af5.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -mtls-dialect=gnu2 -version -o /tmp/cckOvoqq.s]
+        ignore line: [GNU C++20 (GCC) version 16.2.1 20261029 (Red Hat 16.2.1-3) (x86_64-redhat-linux)]
+        ignore line: [	compiled by GNU C version 16.2.1 20261029 (Red Hat 16.2.1-3)  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.4.1  isl version isl-0.24-GMP]
         ignore line: []
         ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
         ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-redhat-linux/16/include-fixed"]
@@ -715,33 +767,33 @@ events:
         ignore line: [ /usr/local/include]
         ignore line: [ /usr/include]
         ignore line: [End of search list.]
-        ignore line: [Compiler executable checksum: 65ab9aa42e0ee60985a3e473fe6610c4]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c5e7e.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_c5e7e.dir/']
-        ignore line: [ as -v --64 -o CMakeFiles/cmTC_c5e7e.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccqY7X4c.s]
-        ignore line: [GNU assembler version 2.46.1 (x86_64-redhat-linux) using BFD version version 2.46.1-1.fc44]
+        ignore line: [Compiler executable checksum: c288b44cad67f1d4dc6ec5eb0626ea54]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_81af5.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_81af5.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_81af5.dir/CMakeCXXCompilerABI.cpp.o /tmp/cckOvoqq.s]
+        ignore line: [GNU assembler version 2.47 (x86_64-redhat-linux) using BFD version version 2.47.20260726]
         ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-redhat-linux/16/:/usr/libexec/gcc/x86_64-redhat-linux/16/:/usr/libexec/gcc/x86_64-redhat-linux/:/usr/lib/gcc/x86_64-redhat-linux/16/:/usr/lib/gcc/x86_64-redhat-linux/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-redhat-linux/16/:/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/usr/lib/gcc/x86_64-redhat-linux/16/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c5e7e.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_c5e7e.dir/CMakeCXXCompilerABI.cpp.']
-        ignore line: [[2/2] : && /usr/bin/g++  -v -Wl -v CMakeFiles/cmTC_c5e7e.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_c5e7e   && :]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_81af5.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_81af5.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [[2/2] : && /usr/bin/g++  -v -Wl -v CMakeFiles/cmTC_81af5.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_81af5   && :]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/g++]
         ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-redhat-linux/16/lto-wrapper]
         ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
         ignore line: [OFFLOAD_TARGET_DEFAULT=1]
         ignore line: [Target: x86_64-redhat-linux]
-        ignore line: [Configured with: ../configure --enable-bootstrap --enable-languages=c c++ fortran objc obj-c++ ada go d m2 cobol algol68 lto --prefix=/usr --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://bugzilla.redhat.com/ --enable-shared --enable-threads=posix --enable-checking=release --enable-multilib --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-gcc-major-version-only --enable-libstdcxx-backtrace --with-libstdcxx-zoneinfo=/usr/share/zoneinfo --with-linker-hash-style=gnu --enable-plugin --enable-initfini-array --with-isl=/builddir/build/BUILD/gcc-16.2.1-build/gcc-16.2.1-20260819/obj-x86_64-redhat-linux/isl-install --enable-offload-targets=nvptx-none amdgcn-amdhsa --enable-offload-defaulted --without-cuda-driver --enable-gnu-indirect-function --enable-cet --with-tune=generic --with-tls=gnu2 --with-arch_32=i686 --build=x86_64-redhat-linux --with-build-config=bootstrap-lto --enable-link-serialization=1 --disable-libssp]
+        ignore line: [Configured with: ../configure --enable-bootstrap --enable-languages=c c++ fortran objc obj-c++ ada go d m2 cobol algol68 lto --prefix=/usr --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://bugzilla.redhat.com/ --enable-shared --enable-threads=posix --enable-checking=release --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-gcc-major-version-only --enable-plugin --enable-initfini-array --enable-libstdcxx-backtrace --with-libstdcxx-zoneinfo=/usr/share/zoneinfo --with-isl=/builddir/build/BUILD/gcc-16.2.1-build/gcc-16.2.1-20261029/obj-x86_64-redhat-linux/isl-install --enable-gnu-indirect-function --enable-multilib --with-linker-hash-style=gnu --enable-offload-targets=nvptx-none amdgcn-amdhsa --enable-offload-defaulted --without-cuda-driver --enable-cet --with-tune=generic --with-tls=gnu2 --with-arch_32=i686 --build=x86_64-redhat-linux --with-build-config=bootstrap-lto --enable-link-serialization=1 --disable-libssp]
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
-        ignore line: [gcc version 16.2.1 20260819 (Red Hat 16.2.1-2) (GCC) ]
+        ignore line: [gcc version 16.2.1 20261029 (Red Hat 16.2.1-3) (GCC) ]
         ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-redhat-linux/16/:/usr/libexec/gcc/x86_64-redhat-linux/16/:/usr/libexec/gcc/x86_64-redhat-linux/:/usr/lib/gcc/x86_64-redhat-linux/16/:/usr/lib/gcc/x86_64-redhat-linux/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-redhat-linux/16/:/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/usr/lib/gcc/x86_64-redhat-linux/16/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_c5e7e' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'cmTC_c5e7e.']
-        link line: [ /usr/libexec/gcc/x86_64-redhat-linux/16/collect2 -plugin /usr/libexec/gcc/x86_64-redhat-linux/16/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-redhat-linux/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccF8PbS4.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --no-add-needed --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_c5e7e /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crt1.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crti.o /usr/lib/gcc/x86_64-redhat-linux/16/crtbegin.o -L/usr/lib/gcc/x86_64-redhat-linux/16 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_c5e7e.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-redhat-linux/16/crtend.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crtn.o]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_81af5' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'cmTC_81af5.']
+        link line: [ /usr/libexec/gcc/x86_64-redhat-linux/16/collect2 -plugin /usr/libexec/gcc/x86_64-redhat-linux/16/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-redhat-linux/16/lto-wrapper -plugin-opt=-fresolution=/tmp/cc7OJMcL.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --no-add-needed --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_81af5 /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crt1.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crti.o /usr/lib/gcc/x86_64-redhat-linux/16/crtbegin.o -L/usr/lib/gcc/x86_64-redhat-linux/16 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_81af5.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-redhat-linux/16/crtend.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crtn.o]
           arg [/usr/libexec/gcc/x86_64-redhat-linux/16/collect2] ==> ignore
           arg [-plugin] ==> ignore
           arg [/usr/libexec/gcc/x86_64-redhat-linux/16/liblto_plugin.so] ==> ignore
           arg [-plugin-opt=/usr/libexec/gcc/x86_64-redhat-linux/16/lto-wrapper] ==> ignore
-          arg [-plugin-opt=-fresolution=/tmp/ccF8PbS4.res] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/cc7OJMcL.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
           arg [-plugin-opt=-pass-through=-latomic_asneeded] ==> ignore
@@ -757,7 +809,7 @@ events:
           arg [-dynamic-linker] ==> ignore
           arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_c5e7e] ==> ignore
+          arg [cmTC_81af5] ==> ignore
           arg [/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crt1.o] ==> obj [/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crt1.o]
           arg [/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crti.o] ==> obj [/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crti.o]
           arg [/usr/lib/gcc/x86_64-redhat-linux/16/crtbegin.o] ==> obj [/usr/lib/gcc/x86_64-redhat-linux/16/crtbegin.o]
@@ -769,7 +821,7 @@ events:
           arg [-L/lib] ==> dir [/lib]
           arg [-L/usr/lib] ==> dir [/usr/lib]
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_c5e7e.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [CMakeFiles/cmTC_81af5.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
           arg [-lstdc++] ==> lib [stdc++]
           arg [-lm] ==> lib [m]
           arg [-lgcc_s] ==> lib [gcc_s]
@@ -780,8 +832,8 @@ events:
           arg [-lgcc] ==> lib [gcc]
           arg [/usr/lib/gcc/x86_64-redhat-linux/16/crtend.o] ==> obj [/usr/lib/gcc/x86_64-redhat-linux/16/crtend.o]
           arg [/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crtn.o] ==> obj [/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crtn.o]
-        ignore line: [collect2 version 16.2.1 20260819 (Red Hat 16.2.1-2)]
-        ignore line: [/usr/bin/ld -plugin /usr/libexec/gcc/x86_64-redhat-linux/16/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-redhat-linux/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccF8PbS4.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --no-add-needed --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_c5e7e /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crt1.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crti.o /usr/lib/gcc/x86_64-redhat-linux/16/crtbegin.o -L/usr/lib/gcc/x86_64-redhat-linux/16 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_c5e7e.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-redhat-linux/16/crtend.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crtn.o]
+        ignore line: [collect2 version 16.2.1 20261029 (Red Hat 16.2.1-3)]
+        ignore line: [/usr/bin/ld -plugin /usr/libexec/gcc/x86_64-redhat-linux/16/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-redhat-linux/16/lto-wrapper -plugin-opt=-fresolution=/tmp/cc7OJMcL.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --no-add-needed --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_81af5 /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crt1.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crti.o /usr/lib/gcc/x86_64-redhat-linux/16/crtbegin.o -L/usr/lib/gcc/x86_64-redhat-linux/16 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_81af5.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-redhat-linux/16/crtend.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crtn.o]
         linker tool for 'CXX': /usr/bin/ld
         collapse obj [/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crt1.o] ==> [/usr/lib64/crt1.o]
         collapse obj [/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crti.o] ==> [/usr/lib64/crti.o]
@@ -808,7 +860,7 @@ events:
       - "CMakeLists.txt:3 (project)"
     message: |
       Running the CXX compiler's linker: "/usr/bin/ld" "-v"
-      GNU ld version 2.46.1-1.fc44
+      GNU ld version 2.47.20260726
   -
     kind: "try_compile-v1"
     backtrace:
@@ -830,8 +882,8 @@ events:
       - "build/Desktop_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake:235 (find_package)"
       - "CMakeLists.txt:8 (find_package)"
     directories:
-      source: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/CMakeScratch/TryCompile-AAah5G"
-      binary: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/CMakeScratch/TryCompile-AAah5G"
+      source: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/CMakeScratch/TryCompile-Q2zX4D"
+      binary: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/CMakeScratch/TryCompile-Q2zX4D"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -842,11 +894,11 @@ events:
       variable: "CMAKE_HAVE_LIBC_PTHREAD"
       cached: true
       stdout: |
-        Change Dir: '/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/CMakeScratch/TryCompile-AAah5G'
+        Change Dir: '/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/CMakeScratch/TryCompile-Q2zX4D'
         
-        Run Build Command(s): /usr/bin/ninja -v cmTC_d9cb6
-        [1/2] /usr/bin/g++ -DCMAKE_HAVE_LIBC_PTHREAD  -std=gnu++17 -o CMakeFiles/cmTC_d9cb6.dir/src.cxx.o -c '/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/CMakeScratch/TryCompile-AAah5G/src.cxx'
-        [2/2] : && /usr/bin/g++   CMakeFiles/cmTC_d9cb6.dir/src.cxx.o -o cmTC_d9cb6   && :
+        Run Build Command(s): /usr/bin/ninja -v cmTC_3e3e4
+        [1/2] /usr/bin/g++ -DCMAKE_HAVE_LIBC_PTHREAD  -std=gnu++17 -o CMakeFiles/cmTC_3e3e4.dir/src.cxx.o -c /home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/CMakeScratch/TryCompile-Q2zX4D/src.cxx
+        [2/2] : && /usr/bin/g++   CMakeFiles/cmTC_3e3e4.dir/src.cxx.o -o cmTC_3e3e4   && :
         
       exitCode: 0
   -
@@ -902,35 +954,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/Qt6Config.cmake"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/Qt6Config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/qt6-config.cmake"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/qt6-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/Qt6.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/Qt6.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/qt6.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/qt6.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/Qt6.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/Qt6.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/qt6.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/qt6.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/Qt6.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/Qt6.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/qt6.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/qt6.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -1145,6 +1197,8 @@ events:
         - "/home/dullahan/bin"
         - "/usr/local/bin"
         - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
+        - "/usr/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/usr/local"
@@ -1215,35 +1269,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/Qt6CoreToolsConfig.cmake"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/Qt6CoreToolsConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/qt6coretools-config.cmake"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/qt6coretools-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/Qt6CoreTools.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/Qt6CoreTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/qt6coretools.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/qt6coretools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/Qt6CoreTools.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/Qt6CoreTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/qt6coretools.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/qt6coretools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/Qt6CoreTools.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/Qt6CoreTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/qt6coretools.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/qt6coretools.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -1265,6 +1319,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -1336,35 +1392,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/Qt6GuiToolsConfig.cmake"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/Qt6GuiToolsConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/qt6guitools-config.cmake"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/qt6guitools-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/Qt6GuiTools.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/Qt6GuiTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/qt6guitools.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/qt6guitools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/Qt6GuiTools.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/Qt6GuiTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/qt6guitools.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/qt6guitools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/Qt6GuiTools.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/Qt6GuiTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/qt6guitools.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/qt6guitools.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -1386,6 +1442,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -1453,35 +1511,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/Qt6WidgetsToolsConfig.cmake"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/Qt6WidgetsToolsConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/qt6widgetstools-config.cmake"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/qt6widgetstools-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/Qt6WidgetsTools.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/Qt6WidgetsTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/qt6widgetstools.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/qt6widgetstools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/Qt6WidgetsTools.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/Qt6WidgetsTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/qt6widgetstools.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/qt6widgetstools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/Qt6WidgetsTools.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/Qt6WidgetsTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/qt6widgetstools.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/qt6widgetstools.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -1503,6 +1561,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -1537,8 +1597,8 @@ events:
     checks:
       - "Performing Test HAVE_STDATOMIC"
     directories:
-      source: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/CMakeScratch/TryCompile-cYoTeJ"
-      binary: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/CMakeScratch/TryCompile-cYoTeJ"
+      source: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/CMakeScratch/TryCompile-BAshR8"
+      binary: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/CMakeScratch/TryCompile-BAshR8"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -1549,11 +1609,11 @@ events:
       variable: "HAVE_STDATOMIC"
       cached: true
       stdout: |
-        Change Dir: '/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/CMakeScratch/TryCompile-cYoTeJ'
+        Change Dir: '/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/CMakeScratch/TryCompile-BAshR8'
         
-        Run Build Command(s): /usr/bin/ninja -v cmTC_95489
-        [1/2] /usr/bin/g++ -DHAVE_STDATOMIC  -std=gnu++17 -o CMakeFiles/cmTC_95489.dir/src.cxx.o -c '/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/CMakeScratch/TryCompile-cYoTeJ/src.cxx'
-        [2/2] : && /usr/bin/g++   CMakeFiles/cmTC_95489.dir/src.cxx.o -o cmTC_95489   && :
+        Run Build Command(s): /usr/bin/ninja -v cmTC_c4fae
+        [1/2] /usr/bin/g++ -DHAVE_STDATOMIC  -std=gnu++17 -o CMakeFiles/cmTC_c4fae.dir/src.cxx.o -c /home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/CMakeScratch/TryCompile-BAshR8/src.cxx
+        [2/2] : && /usr/bin/g++   CMakeFiles/cmTC_c4fae.dir/src.cxx.o -o cmTC_c4fae   && :
         
       exitCode: 0
   -
@@ -1614,35 +1674,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/Qt6CoreConfig.cmake"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/Qt6CoreConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/qt6core-config.cmake"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/qt6core-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/Qt6Core.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/Qt6Core.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/qt6core.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/qt6core.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/Qt6Core.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/Qt6Core.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/qt6core.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/qt6core.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/Qt6Core.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/Qt6Core.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/qt6core.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/qt6core.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -1672,6 +1732,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -1723,6 +1785,7 @@ events:
       - "/home/dullahan/bin/"
       - "/usr/local/bin/"
       - "/usr/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
       - "/usr/local/include/"
       - "/usr/local/"
       - "/include/"
@@ -1744,6 +1807,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -1797,6 +1862,7 @@ events:
       - "/home/dullahan/bin/"
       - "/usr/local/bin/"
       - "/usr/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
       - "/usr/local/include/"
       - "/usr/local/"
       - "/include/"
@@ -1815,6 +1881,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -1868,6 +1936,7 @@ events:
       - "/home/dullahan/bin/"
       - "/usr/local/bin/"
       - "/usr/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
       - "/usr/local/include/"
       - "/usr/local/"
       - "/include/"
@@ -1886,6 +1955,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -1939,6 +2010,7 @@ events:
       - "/home/dullahan/bin/"
       - "/usr/local/bin/"
       - "/usr/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
       - "/usr/local/include/"
       - "/usr/local/"
       - "/include/"
@@ -1957,6 +2029,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -2010,6 +2084,7 @@ events:
       - "/home/dullahan/bin/"
       - "/usr/local/bin/"
       - "/usr/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
       - "/usr/local/include/"
       - "/usr/local/"
       - "/include/"
@@ -2028,6 +2103,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -2081,6 +2158,7 @@ events:
       - "/home/dullahan/bin/"
       - "/usr/local/bin/"
       - "/usr/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
       - "/usr/local/include/"
       - "/usr/local/"
       - "/include/"
@@ -2101,6 +2179,7 @@ events:
       - "/home/dullahan/bin/GL/xmesa.h"
       - "/usr/local/bin/GL/xmesa.h"
       - "/usr/bin/GL/xmesa.h"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/GL/xmesa.h"
       - "/usr/local/include/GL/xmesa.h"
       - "/usr/local/GL/xmesa.h"
       - "/include/GL/xmesa.h"
@@ -2122,6 +2201,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -2175,6 +2256,7 @@ events:
       - "/home/dullahan/bin/"
       - "/usr/local/bin/"
       - "/usr/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
       - "/usr/local/include/"
       - "/usr/local/"
       - "/include/"
@@ -2192,6 +2274,7 @@ events:
       - "/home/dullahan/bin/GL/glu.h"
       - "/usr/local/bin/GL/glu.h"
       - "/usr/bin/GL/glu.h"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/GL/glu.h"
       - "/usr/local/include/GL/glu.h"
       - "/usr/local/GL/glu.h"
       - "/include/GL/glu.h"
@@ -2210,6 +2293,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -2260,8 +2345,10 @@ events:
       - "/usr/lib64/"
       - "/usr/lib/"
       - "/usr/"
+      - "/home/dullahan/.local/bin/"
       - "/usr/local/bin/"
       - "/usr/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
       - "/usr/local/lib64/"
       - "/usr/local/lib/"
       - "/usr/local/"
@@ -2277,6 +2364,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -2327,8 +2416,10 @@ events:
       - "/usr/lib64/"
       - "/usr/lib/"
       - "/usr/"
+      - "/home/dullahan/.local/bin/"
       - "/usr/local/bin/"
       - "/usr/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
       - "/usr/local/lib64/"
       - "/usr/local/lib/"
       - "/usr/local/"
@@ -2344,6 +2435,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -2394,8 +2487,10 @@ events:
       - "/usr/lib64/"
       - "/usr/lib/"
       - "/usr/"
+      - "/home/dullahan/.local/bin/"
       - "/usr/local/bin/"
       - "/usr/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
       - "/usr/local/lib64/"
       - "/usr/local/lib/"
       - "/usr/local/"
@@ -2411,6 +2506,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -2461,8 +2558,10 @@ events:
       - "/usr/lib64/"
       - "/usr/lib/"
       - "/usr/"
+      - "/home/dullahan/.local/bin/"
       - "/usr/local/bin/"
       - "/usr/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
       - "/usr/local/lib64/"
       - "/usr/local/lib/"
       - "/usr/local/"
@@ -2478,6 +2577,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -2529,8 +2630,10 @@ events:
       - "/usr/lib64/"
       - "/usr/lib/"
       - "/usr/"
+      - "/home/dullahan/.local/bin/"
       - "/usr/local/bin/"
       - "/usr/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
       - "/usr/local/lib64/"
       - "/usr/local/lib/"
       - "/usr/local/"
@@ -2542,8 +2645,10 @@ events:
       - "/usr/lib64/"
       - "/usr/lib/"
       - "/usr/"
+      - "/home/dullahan/.local/bin/"
       - "/usr/local/bin/"
       - "/usr/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
       - "/usr/local/lib64/"
       - "/usr/local/lib/"
       - "/usr/local/"
@@ -2559,6 +2664,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -2610,8 +2717,10 @@ events:
       - "/usr/lib64/"
       - "/usr/lib/"
       - "/usr/"
+      - "/home/dullahan/.local/bin/"
       - "/usr/local/bin/"
       - "/usr/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
       - "/usr/local/lib64/"
       - "/usr/local/lib/"
       - "/usr/local/"
@@ -2623,8 +2732,10 @@ events:
       - "/usr/lib64/"
       - "/usr/lib/"
       - "/usr/"
+      - "/home/dullahan/.local/bin/"
       - "/usr/local/bin/"
       - "/usr/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
       - "/usr/local/lib64/"
       - "/usr/local/lib/"
       - "/usr/local/"
@@ -2635,8 +2746,10 @@ events:
       - "/usr/lib64/"
       - "/usr/lib/"
       - "/usr/"
+      - "/home/dullahan/.local/bin/"
       - "/usr/local/bin/"
       - "/usr/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
       - "/usr/local/lib64/"
       - "/usr/local/lib/"
       - "/usr/local/"
@@ -2652,6 +2765,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -2703,6 +2818,7 @@ events:
       - "/home/dullahan/bin/"
       - "/usr/local/bin/"
       - "/usr/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
       - "/usr/local/include/"
       - "/usr/local/"
       - "/include/"
@@ -2721,6 +2837,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -2769,8 +2887,10 @@ events:
       - "/usr/lib64/"
       - "/usr/lib/"
       - "/usr/"
+      - "/home/dullahan/.local/bin/"
       - "/usr/local/bin/"
       - "/usr/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
       - "/usr/local/lib64/"
       - "/usr/local/lib/"
       - "/usr/local/"
@@ -2786,6 +2906,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -2838,6 +2960,7 @@ events:
       - "/home/dullahan/bin/"
       - "/usr/local/bin/"
       - "/usr/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
       - "/usr/local/bin/"
       - "/usr/local/sbin/"
       - "/usr/local/"
@@ -2860,6 +2983,7 @@ events:
       - "/home/dullahan/bin/glslc"
       - "/usr/local/bin/glslc"
       - "/usr/bin/glslc"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/glslc"
       - "/usr/local/bin/glslc"
       - "/usr/local/sbin/glslc"
       - "/usr/local/glslc"
@@ -2882,6 +3006,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -2932,6 +3058,7 @@ events:
       - "/home/dullahan/bin/"
       - "/usr/local/bin/"
       - "/usr/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
       - "/usr/local/bin/"
       - "/usr/local/sbin/"
       - "/usr/local/"
@@ -2954,6 +3081,7 @@ events:
       - "/home/dullahan/bin/glslangValidator"
       - "/usr/local/bin/glslangValidator"
       - "/usr/bin/glslangValidator"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/glslangValidator"
       - "/usr/local/bin/glslangValidator"
       - "/usr/local/sbin/glslangValidator"
       - "/usr/local/glslangValidator"
@@ -2976,6 +3104,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -3055,35 +3185,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/Qt6DBusToolsConfig.cmake"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/Qt6DBusToolsConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/qt6dbustools-config.cmake"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/qt6dbustools-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/Qt6DBusTools.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/Qt6DBusTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/qt6dbustools.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/qt6dbustools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/Qt6DBusTools.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/Qt6DBusTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/qt6dbustools.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/qt6dbustools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/Qt6DBusTools.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/Qt6DBusTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/qt6dbustools.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/qt6dbustools.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -3105,6 +3235,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -3180,35 +3312,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/Qt6DBusConfig.cmake"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/Qt6DBusConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/qt6dbus-config.cmake"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/qt6dbus-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/Qt6DBus.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/Qt6DBus.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/qt6dbus.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/qt6dbus.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/Qt6DBus.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/Qt6DBus.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/qt6dbus.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/qt6dbus.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/Qt6DBus.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/Qt6DBus.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/qt6dbus.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/qt6dbus.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -3238,6 +3370,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -3307,35 +3441,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/Qt6GuiConfig.cmake"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/Qt6GuiConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/qt6gui-config.cmake"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/qt6gui-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/Qt6Gui.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/Qt6Gui.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/qt6gui.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/qt6gui.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/Qt6Gui.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/Qt6Gui.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/qt6gui.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/qt6gui.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/Qt6Gui.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/Qt6Gui.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/qt6gui.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/qt6gui.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -3365,6 +3499,8 @@ events:
         - "/home/dullahan/.local/bin"
         - "/home/dullahan/bin"
         - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
         - "/usr/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
@@ -3421,35 +3557,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/Qt6WidgetsConfig.cmake"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/Qt6WidgetsConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/qt6widgets-config.cmake"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/qt6widgets-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/Qt6Widgets.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/Qt6Widgets.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/qt6widgets.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/qt6widgets.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/Qt6Widgets.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/Qt6Widgets.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/qt6widgets.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/qt6widgets.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/Qt6Widgets.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/Qt6Widgets.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/qt6widgets.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/qt6widgets.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -3504,6 +3640,8 @@ events:
         - "/home/dullahan/bin"
         - "/usr/local/bin"
         - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
+        - "/usr/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/usr/local"
@@ -3514,254 +3652,6 @@ events:
         - "/usr/X11R6"
         - "/usr/pkg"
         - "/opt"
-...
-
----
-events:
-  -
-    kind: "find-v1"
-    backtrace:
-      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:517 (find_program)"
-      - "build/Desktop_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake:283 (find_package)"
-      - "CMakeLists.txt:9 (find_package)"
-    mode: "program"
-    variable: "PKG_CONFIG_EXECUTABLE"
-    description: "pkg-config executable"
-    settings:
-      SearchFramework: "NEVER"
-      SearchAppBundle: "NEVER"
-      CMAKE_FIND_USE_CMAKE_PATH: true
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "pkg-config"
-      - "pkgconf"
-    candidate_directories:
-      - "/usr/bin/"
-      - "/usr/sbin/"
-      - "/usr/"
-      - "/home/dullahan/.local/bin/"
-      - "/home/dullahan/bin/"
-      - "/usr/local/bin/"
-      - "/usr/bin/"
-      - "/usr/local/bin/"
-      - "/usr/local/sbin/"
-      - "/usr/local/"
-      - "/bin/"
-      - "/sbin/"
-      - "/tmp/bin/"
-      - "/tmp/sbin/"
-      - "/tmp/"
-      - "/usr/X11R6/bin/"
-      - "/usr/X11R6/sbin/"
-      - "/usr/X11R6/"
-      - "/usr/pkg/bin/"
-      - "/usr/pkg/sbin/"
-      - "/usr/pkg/"
-      - "/opt/bin/"
-      - "/opt/sbin/"
-      - "/opt/"
-    found: "/usr/bin/pkg-config"
-    search_context:
-      CMAKE_PREFIX_PATH:
-        - "/usr"
-      ENV{PATH}:
-        - "/home/dullahan/.local/bin"
-        - "/home/dullahan/bin"
-        - "/usr/local/bin"
-        - "/usr/bin"
-      CMAKE_INSTALL_PREFIX: "/tmp"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "/usr/local"
-        - "/usr"
-        - "/"
-        - "/usr"
-        - "/tmp"
-        - "/usr/X11R6"
-        - "/usr/pkg"
-        - "/opt"
-  -
-    kind: "find-v1"
-    backtrace:
-      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:761 (find_library)"
-      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:811 (_pkg_find_libs)"
-      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:1149 (_pkg_recalculate)"
-      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:1166 (_pkg_check_modules_internal)"
-      - "CMakeLists.txt:11 (pkg_check_modules)"
-    mode: "library"
-    variable: "pkgcfg_lib_FFMPEG_avformat"
-    description: "Path to a library."
-    settings:
-      SearchFramework: "NEVER"
-      SearchAppBundle: "NEVER"
-      CMAKE_FIND_USE_CMAKE_PATH: true
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "avformat"
-    candidate_directories:
-      - "/usr/lib64/"
-    found: "/usr/lib64/libavformat.so"
-    search_context:
-      CMAKE_PREFIX_PATH:
-        - "/usr"
-      ENV{PATH}:
-        - "/home/dullahan/.local/bin"
-        - "/home/dullahan/bin"
-        - "/usr/local/bin"
-        - "/usr/bin"
-      CMAKE_INSTALL_PREFIX: "/tmp"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "/usr/local"
-        - "/usr"
-        - "/"
-        - "/usr"
-        - "/tmp"
-        - "/usr/X11R6"
-        - "/usr/pkg"
-        - "/opt"
-      CMAKE_SYSTEM_LIBRARY_PATH:
-        - "/usr/lib/X11"
-  -
-    kind: "find-v1"
-    backtrace:
-      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:761 (find_library)"
-      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:811 (_pkg_find_libs)"
-      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:1149 (_pkg_recalculate)"
-      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:1166 (_pkg_check_modules_internal)"
-      - "CMakeLists.txt:11 (pkg_check_modules)"
-    mode: "library"
-    variable: "pkgcfg_lib_FFMPEG_avcodec"
-    description: "Path to a library."
-    settings:
-      SearchFramework: "NEVER"
-      SearchAppBundle: "NEVER"
-      CMAKE_FIND_USE_CMAKE_PATH: true
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "avcodec"
-    candidate_directories:
-      - "/usr/lib64/"
-    found: "/usr/lib64/libavcodec.so"
-    search_context:
-      CMAKE_PREFIX_PATH:
-        - "/usr"
-      ENV{PATH}:
-        - "/home/dullahan/.local/bin"
-        - "/home/dullahan/bin"
-        - "/usr/local/bin"
-        - "/usr/bin"
-      CMAKE_INSTALL_PREFIX: "/tmp"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "/usr/local"
-        - "/usr"
-        - "/"
-        - "/usr"
-        - "/tmp"
-        - "/usr/X11R6"
-        - "/usr/pkg"
-        - "/opt"
-      CMAKE_SYSTEM_LIBRARY_PATH:
-        - "/usr/lib/X11"
-  -
-    kind: "find-v1"
-    backtrace:
-      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:761 (find_library)"
-      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:811 (_pkg_find_libs)"
-      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:1149 (_pkg_recalculate)"
-      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:1166 (_pkg_check_modules_internal)"
-      - "CMakeLists.txt:11 (pkg_check_modules)"
-    mode: "library"
-    variable: "pkgcfg_lib_FFMPEG_swscale"
-    description: "Path to a library."
-    settings:
-      SearchFramework: "NEVER"
-      SearchAppBundle: "NEVER"
-      CMAKE_FIND_USE_CMAKE_PATH: true
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "swscale"
-    candidate_directories:
-      - "/usr/lib64/"
-    found: "/usr/lib64/libswscale.so"
-    search_context:
-      CMAKE_PREFIX_PATH:
-        - "/usr"
-      ENV{PATH}:
-        - "/home/dullahan/.local/bin"
-        - "/home/dullahan/bin"
-        - "/usr/local/bin"
-        - "/usr/bin"
-      CMAKE_INSTALL_PREFIX: "/tmp"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "/usr/local"
-        - "/usr"
-        - "/"
-        - "/usr"
-        - "/tmp"
-        - "/usr/X11R6"
-        - "/usr/pkg"
-        - "/opt"
-      CMAKE_SYSTEM_LIBRARY_PATH:
-        - "/usr/lib/X11"
-  -
-    kind: "find-v1"
-    backtrace:
-      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:761 (find_library)"
-      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:811 (_pkg_find_libs)"
-      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:1149 (_pkg_recalculate)"
-      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:1166 (_pkg_check_modules_internal)"
-      - "CMakeLists.txt:11 (pkg_check_modules)"
-    mode: "library"
-    variable: "pkgcfg_lib_FFMPEG_avutil"
-    description: "Path to a library."
-    settings:
-      SearchFramework: "NEVER"
-      SearchAppBundle: "NEVER"
-      CMAKE_FIND_USE_CMAKE_PATH: true
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "avutil"
-    candidate_directories:
-      - "/usr/lib64/"
-    found: "/usr/lib64/libavutil.so"
-    search_context:
-      CMAKE_PREFIX_PATH:
-        - "/usr"
-      ENV{PATH}:
-        - "/home/dullahan/.local/bin"
-        - "/home/dullahan/bin"
-        - "/usr/local/bin"
-        - "/usr/bin"
-      CMAKE_INSTALL_PREFIX: "/tmp"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "/usr/local"
-        - "/usr"
-        - "/"
-        - "/usr"
-        - "/tmp"
-        - "/usr/X11R6"
-        - "/usr/pkg"
-        - "/opt"
-      CMAKE_SYSTEM_LIBRARY_PATH:
-        - "/usr/lib/X11"
-...
-
----
-events:
   -
     kind: "find_package-v1"
     backtrace:
@@ -3810,35 +3700,35 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/Qt6ConcurrentConfig.cmake"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/Qt6ConcurrentConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/qt6concurrent-config.cmake"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/qt6concurrent-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/Qt6Concurrent.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/Qt6Concurrent.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/qt6concurrent.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib64/cps/qt6concurrent.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/Qt6Concurrent.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/Qt6Concurrent.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/qt6concurrent.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/lib/cps/qt6concurrent.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/Qt6Concurrent.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/Qt6Concurrent.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/qt6concurrent.cps"
+        path: "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/pkgRedirects/share/cps/qt6concurrent.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -3885,14 +3775,264 @@ events:
         - "/home/dullahan/bin"
         - "/usr/local/bin"
         - "/usr/bin"
-      CMAKE_INSTALL_PREFIX: "/tmp"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
+        - "/usr/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/usr/local"
         - "/usr"
         - "/"
         - "/usr"
-        - "/tmp"
+        - "/usr/local"
         - "/usr/X11R6"
         - "/usr/pkg"
         - "/opt"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:517 (find_program)"
+      - "build/Desktop_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake:283 (find_package)"
+      - "CMakeLists.txt:9 (find_package)"
+    mode: "program"
+    variable: "PKG_CONFIG_EXECUTABLE"
+    description: "pkg-config executable"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "pkg-config"
+      - "pkgconf"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/sbin/"
+      - "/usr/"
+      - "/home/dullahan/.local/bin/"
+      - "/home/dullahan/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/"
+      - "/bin/"
+      - "/sbin/"
+      - "/usr/X11R6/bin/"
+      - "/usr/X11R6/sbin/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/bin/"
+      - "/usr/pkg/sbin/"
+      - "/usr/pkg/"
+      - "/opt/bin/"
+      - "/opt/sbin/"
+      - "/opt/"
+    found: "/usr/bin/pkg-config"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/usr"
+      ENV{PATH}:
+        - "/home/dullahan/.local/bin"
+        - "/home/dullahan/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
+        - "/usr/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:761 (find_library)"
+      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:811 (_pkg_find_libs)"
+      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:1149 (_pkg_recalculate)"
+      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:1166 (_pkg_check_modules_internal)"
+      - "CMakeLists.txt:11 (pkg_check_modules)"
+    mode: "library"
+    variable: "pkgcfg_lib_FFMPEG_avformat"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "avformat"
+    candidate_directories:
+      - "/usr/lib64/"
+    found: "/usr/lib64/libavformat.so"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/usr"
+      ENV{PATH}:
+        - "/home/dullahan/.local/bin"
+        - "/home/dullahan/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
+        - "/usr/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:761 (find_library)"
+      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:811 (_pkg_find_libs)"
+      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:1149 (_pkg_recalculate)"
+      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:1166 (_pkg_check_modules_internal)"
+      - "CMakeLists.txt:11 (pkg_check_modules)"
+    mode: "library"
+    variable: "pkgcfg_lib_FFMPEG_avcodec"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "avcodec"
+    candidate_directories:
+      - "/usr/lib64/"
+    found: "/usr/lib64/libavcodec.so"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/usr"
+      ENV{PATH}:
+        - "/home/dullahan/.local/bin"
+        - "/home/dullahan/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
+        - "/usr/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:761 (find_library)"
+      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:811 (_pkg_find_libs)"
+      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:1149 (_pkg_recalculate)"
+      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:1166 (_pkg_check_modules_internal)"
+      - "CMakeLists.txt:11 (pkg_check_modules)"
+    mode: "library"
+    variable: "pkgcfg_lib_FFMPEG_swscale"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "swscale"
+    candidate_directories:
+      - "/usr/lib64/"
+    found: "/usr/lib64/libswscale.so"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/usr"
+      ENV{PATH}:
+        - "/home/dullahan/.local/bin"
+        - "/home/dullahan/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
+        - "/usr/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:761 (find_library)"
+      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:811 (_pkg_find_libs)"
+      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:1149 (_pkg_recalculate)"
+      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:1166 (_pkg_check_modules_internal)"
+      - "CMakeLists.txt:11 (pkg_check_modules)"
+    mode: "library"
+    variable: "pkgcfg_lib_FFMPEG_avutil"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "avutil"
+    candidate_directories:
+      - "/usr/lib64/"
+    found: "/usr/lib64/libavutil.so"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/usr"
+      ENV{PATH}:
+        - "/home/dullahan/.local/bin"
+        - "/home/dullahan/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/dullahan/.local/share/JetBrains/Toolbox/scripts"
+        - "/usr/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
 ...

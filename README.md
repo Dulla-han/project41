@@ -1,1 +1,1 @@
-# Automatic Animation Algorithm Interpolation Benchmark
+# Benchmark for video frame interpolation algorithms

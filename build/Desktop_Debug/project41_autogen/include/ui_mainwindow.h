@@ -12,6 +12,7 @@
 #include <QtCore/QVariant>
 #include <QtGui/QAction>
 #include <QtWidgets/QApplication>
+#include <QtWidgets/QCheckBox>
 #include <QtWidgets/QComboBox>
 #include <QtWidgets/QGridLayout>
 #include <QtWidgets/QHBoxLayout>
@@ -38,6 +39,16 @@ public:
     QAction *actionLoadFrames;
     QWidget *centralwidget;
     QGridLayout *gridLayout;
+    QWidget *settingsPanel;
+    QPushButton *runButton;
+    QWidget *widget;
+    QHBoxLayout *horizontalLayout_3;
+    QHBoxLayout *horizontalLayout_2;
+    QLabel *interpolationMulLabel;
+    QComboBox *interpolationMulComboBox;
+    QVBoxLayout *verticalLayout_2;
+    QCheckBox *onionSkinCheckBox;
+    QSlider *onionSkinSlider;
     QWidget *resultsPanel;
     QVBoxLayout *verticalLayout;
     QHBoxLayout *ButtonHorizontalLayout;
@@ -58,15 +69,6 @@ public:
     QSpacerItem *verticalSpacer_2;
     QSlider *frameSlider;
     QWidget *benchmarkPage;
-    QWidget *controlsPanel;
-    QVBoxLayout *verticalLayout_2;
-    QSpacerItem *verticalSpacer;
-    QWidget *settingsPanel;
-    QWidget *layoutWidget;
-    QHBoxLayout *horizontalLayout_2;
-    QLabel *interpolationMulLabel;
-    QComboBox *interpolationMulComboBox;
-    QPushButton *runButton;
     QMenuBar *menubar;
     QMenu *menuFile;
     QMenu *menuLoad_Input;
@@ -88,6 +90,63 @@ public:
         centralwidget->setObjectName("centralwidget");
         gridLayout = new QGridLayout(centralwidget);
         gridLayout->setObjectName("gridLayout");
+        settingsPanel = new QWidget(centralwidget);
+        settingsPanel->setObjectName("settingsPanel");
+        settingsPanel->setEnabled(true);
+        settingsPanel->setMinimumSize(QSize(50, 50));
+        settingsPanel->setStyleSheet(QString::fromUtf8("QWidget#settingsPanel {\n"
+"	background-color: rgb(192, 28, 40);\n"
+"}"));
+        runButton = new QPushButton(settingsPanel);
+        runButton->setObjectName("runButton");
+        runButton->setGeometry(QRect(700, 0, 80, 50));
+        runButton->setMinimumSize(QSize(50, 50));
+        widget = new QWidget(settingsPanel);
+        widget->setObjectName("widget");
+        widget->setGeometry(QRect(10, 0, 334, 51));
+        horizontalLayout_3 = new QHBoxLayout(widget);
+        horizontalLayout_3->setObjectName("horizontalLayout_3");
+        horizontalLayout_3->setContentsMargins(0, 0, 0, 0);
+        horizontalLayout_2 = new QHBoxLayout();
+        horizontalLayout_2->setObjectName("horizontalLayout_2");
+        interpolationMulLabel = new QLabel(widget);
+        interpolationMulLabel->setObjectName("interpolationMulLabel");
+
+        horizontalLayout_2->addWidget(interpolationMulLabel);
+
+        interpolationMulComboBox = new QComboBox(widget);
+        interpolationMulComboBox->addItem(QString());
+        interpolationMulComboBox->addItem(QString());
+        interpolationMulComboBox->addItem(QString());
+        interpolationMulComboBox->addItem(QString());
+        interpolationMulComboBox->setObjectName("interpolationMulComboBox");
+
+        horizontalLayout_2->addWidget(interpolationMulComboBox);
+
+
+        horizontalLayout_3->addLayout(horizontalLayout_2);
+
+        verticalLayout_2 = new QVBoxLayout();
+        verticalLayout_2->setObjectName("verticalLayout_2");
+        onionSkinCheckBox = new QCheckBox(widget);
+        onionSkinCheckBox->setObjectName("onionSkinCheckBox");
+
+        verticalLayout_2->addWidget(onionSkinCheckBox);
+
+        onionSkinSlider = new QSlider(widget);
+        onionSkinSlider->setObjectName("onionSkinSlider");
+        onionSkinSlider->setMaximum(100);
+        onionSkinSlider->setValue(50);
+        onionSkinSlider->setOrientation(Qt::Orientation::Horizontal);
+
+        verticalLayout_2->addWidget(onionSkinSlider);
+
+
+        horizontalLayout_3->addLayout(verticalLayout_2);
+
+
+        gridLayout->addWidget(settingsPanel, 1, 0, 1, 1);
+
         resultsPanel = new QWidget(centralwidget);
         resultsPanel->setObjectName("resultsPanel");
         resultsPanel->setMinimumSize(QSize(50, 50));
@@ -129,7 +188,7 @@ public:
         previewScrollArea->setWidgetResizable(true);
         previewRowsContainer = new QWidget();
         previewRowsContainer->setObjectName("previewRowsContainer");
-        previewRowsContainer->setGeometry(QRect(0, 0, 588, 379));
+        previewRowsContainer->setGeometry(QRect(0, 0, 744, 379));
         verticalLayout_4 = new QVBoxLayout(previewRowsContainer);
         verticalLayout_4->setObjectName("verticalLayout_4");
         algorithmPreview1 = new QWidget(previewRowsContainer);
@@ -203,60 +262,7 @@ public:
         verticalLayout->addWidget(contentStack);
 
 
-        gridLayout->addWidget(resultsPanel, 0, 1, 1, 1);
-
-        controlsPanel = new QWidget(centralwidget);
-        controlsPanel->setObjectName("controlsPanel");
-        controlsPanel->setMinimumSize(QSize(150, 50));
-        controlsPanel->setMaximumSize(QSize(150, 16777215));
-        controlsPanel->setStyleSheet(QString::fromUtf8("QWidget#controlsPanel {\n"
-"    background-color: #dce8f5;\n"
-"    border: 1px solid #6688aa;\n"
-"}"));
-        verticalLayout_2 = new QVBoxLayout(controlsPanel);
-        verticalLayout_2->setObjectName("verticalLayout_2");
-        verticalSpacer = new QSpacerItem(20, 40, QSizePolicy::Policy::Minimum, QSizePolicy::Policy::Expanding);
-
-        verticalLayout_2->addItem(verticalSpacer);
-
-
-        gridLayout->addWidget(controlsPanel, 0, 0, 1, 1);
-
-        settingsPanel = new QWidget(centralwidget);
-        settingsPanel->setObjectName("settingsPanel");
-        settingsPanel->setEnabled(true);
-        settingsPanel->setMinimumSize(QSize(50, 50));
-        settingsPanel->setStyleSheet(QString::fromUtf8("QWidget#settingsPanel {\n"
-"	background-color: rgb(192, 28, 40);\n"
-"}"));
-        layoutWidget = new QWidget(settingsPanel);
-        layoutWidget->setObjectName("layoutWidget");
-        layoutWidget->setGeometry(QRect(10, 0, 256, 31));
-        horizontalLayout_2 = new QHBoxLayout(layoutWidget);
-        horizontalLayout_2->setObjectName("horizontalLayout_2");
-        horizontalLayout_2->setContentsMargins(0, 0, 0, 0);
-        interpolationMulLabel = new QLabel(layoutWidget);
-        interpolationMulLabel->setObjectName("interpolationMulLabel");
-
-        horizontalLayout_2->addWidget(interpolationMulLabel);
-
-        interpolationMulComboBox = new QComboBox(layoutWidget);
-        interpolationMulComboBox->addItem(QString());
-        interpolationMulComboBox->addItem(QString());
-        interpolationMulComboBox->addItem(QString());
-        interpolationMulComboBox->addItem(QString());
-        interpolationMulComboBox->setObjectName("interpolationMulComboBox");
-
-        horizontalLayout_2->addWidget(interpolationMulComboBox);
-
-
-        gridLayout->addWidget(settingsPanel, 1, 1, 1, 1);
-
-        runButton = new QPushButton(centralwidget);
-        runButton->setObjectName("runButton");
-        runButton->setMinimumSize(QSize(50, 50));
-
-        gridLayout->addWidget(runButton, 1, 0, 1, 1);
+        gridLayout->addWidget(resultsPanel, 0, 0, 1, 1);
 
         MainWindow->setCentralWidget(centralwidget);
         menubar = new QMenuBar(MainWindow);
@@ -298,19 +304,20 @@ public:
 #if QT_CONFIG(shortcut)
         actionLoadFrames->setShortcut(QCoreApplication::translate("MainWindow", "Ctrl+I", nullptr));
 #endif // QT_CONFIG(shortcut)
-        previewButton->setText(QCoreApplication::translate("MainWindow", "Preview", nullptr));
-        benchmarkButton->setText(QCoreApplication::translate("MainWindow", "Benchmark", nullptr));
-        algorithmNameLabel->setText(QCoreApplication::translate("MainWindow", "Blend", nullptr));
-        startFrameLabel->setText(QCoreApplication::translate("MainWindow", "Start Frame", nullptr));
-        generatedFrameLabel->setText(QCoreApplication::translate("MainWindow", "Generated Frame", nullptr));
-        endFrameLabel->setText(QCoreApplication::translate("MainWindow", "End Frame", nullptr));
+        runButton->setText(QCoreApplication::translate("MainWindow", "Run", nullptr));
         interpolationMulLabel->setText(QCoreApplication::translate("MainWindow", "Interpolation Multiplier", nullptr));
         interpolationMulComboBox->setItemText(0, QCoreApplication::translate("MainWindow", "2x", nullptr));
         interpolationMulComboBox->setItemText(1, QCoreApplication::translate("MainWindow", "4x", nullptr));
         interpolationMulComboBox->setItemText(2, QCoreApplication::translate("MainWindow", "8x", nullptr));
         interpolationMulComboBox->setItemText(3, QCoreApplication::translate("MainWindow", "16x", nullptr));
 
-        runButton->setText(QCoreApplication::translate("MainWindow", "Run", nullptr));
+        onionSkinCheckBox->setText(QCoreApplication::translate("MainWindow", "Onion skin", nullptr));
+        previewButton->setText(QCoreApplication::translate("MainWindow", "Preview", nullptr));
+        benchmarkButton->setText(QCoreApplication::translate("MainWindow", "Benchmark", nullptr));
+        algorithmNameLabel->setText(QCoreApplication::translate("MainWindow", "Blend", nullptr));
+        startFrameLabel->setText(QCoreApplication::translate("MainWindow", "Start Frame", nullptr));
+        generatedFrameLabel->setText(QCoreApplication::translate("MainWindow", "Generated Frame", nullptr));
+        endFrameLabel->setText(QCoreApplication::translate("MainWindow", "End Frame", nullptr));
         menuFile->setTitle(QCoreApplication::translate("MainWindow", "File", nullptr));
         menuLoad_Input->setTitle(QCoreApplication::translate("MainWindow", "Load Input", nullptr));
         menuSettings->setTitle(QCoreApplication::translate("MainWindow", "Settings", nullptr));

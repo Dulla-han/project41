@@ -27,6 +27,7 @@ public:
     void setFrames(const QVector<PreviewFrame> &frames);
     void setFirstVisibleFrame(int index);
     void setCaptionVisible(bool visible);
+    void setOnionSkinEnabled(bool enabled, double balance = 0.5);
 
 protected:
     void resizeEvent(QResizeEvent *event) override;
@@ -38,6 +39,9 @@ private:
     int firstVisibleFrame = 0;
 
     Ui::AlgorithmPreviewRow *ui;
+
+    bool onionSkinEnabled = false;
+    double onionBalance = 0.5;
 };
 
 #endif // ALGORITHMPREVIEWROW_H

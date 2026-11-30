@@ -1,35 +1,55 @@
 # ninja log v7
-357	2617	1794066795820887000	CMakeFiles/project41.dir/main.cpp.o	359472a3c5dea4c9
-5	476	1795282913648248700	build.ninja	de5c880301f5dd87
-5	476	1795282913642624900	/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/cmake_install.cmake	de5c880301f5dd87
-7	322	1795387129919276600	project41_autogen/timestamp	f7a7034de85e09dc
-7	322	1795387129919276600	project41_autogen/mocs_compilation.cpp	f7a7034de85e09dc
-7	322	1795387129919276600	/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/project41_autogen/timestamp	f7a7034de85e09dc
-7	322	1795387129919276600	/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/project41_autogen/mocs_compilation.cpp	f7a7034de85e09dc
-324	2214	1795387129931989200	CMakeFiles/project41.dir/project41_autogen/mocs_compilation.cpp.o	b90e40725c410492
-55	3668	1794067124528579400	CMakeFiles/project41.dir/mainwindow.cpp.o	2768eb6dabaecf7
-3173	3736	1795387132781791500	project41	89ed03ad09dcaeee
-604	2817	1793718139157595900	CMakeFiles/project41.dir/frameview.cpp.o	f8ed00a192a08a4d
-53	1012	1793550396904250300	CMakeFiles/project41.dir/blendinterpolator.cpp.o	9135603b75072f8a
-55	2704	1794067124528943600	CMakeFiles/project41.dir/algorithmpreviewrow.cpp.o	c2aee424cea968d4
-588	2980	1795359366045208600	CMakeFiles/project41.dir/src/processing/blendinterpolator.cpp.o	716327980ba166b9
-324	1808	1795387129932266000	CMakeFiles/project41.dir/src/main.cpp.o	5b292df3818ddbf4
-587	3734	1795359366044823800	CMakeFiles/project41.dir/src/ui/frameview.cpp.o	f379f767286ec3ad
-324	2113	1795387129932847200	CMakeFiles/project41.dir/src/ui/algorithmpreviewrow.cpp.o	c1255cd6bae98a81
-324	3173	1795387129932568200	CMakeFiles/project41.dir/src/ui/mainwindow.cpp.o	10a7d449adf6d861
-588	4516	1795359366045546200	CMakeFiles/project41.dir/src/runners/riferunner.cpp.o	970443ff206667e7
-458	3633	1795365548984890000	CMakeFiles/project41.dir/src/ui/videoinputdialog.cpp.o	bbf09d51fdcb651e
-455	2437	1795364420342843600	CMakeFiles/project41.dir/src/input/videoreader.cpp.o	7b74253e7a5d162e
-456	2527	1795364420343254000	CMakeFiles/project41.dir/src/input/videoselection.cpp.o	130cb54658772803
-13	352	1795477875749323100	project41_autogen/timestamp	f7a7034de85e09dc
-13	352	1795477875749323100	project41_autogen/mocs_compilation.cpp	f7a7034de85e09dc
-13	352	1795477875749323100	/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/project41_autogen/timestamp	f7a7034de85e09dc
-13	352	1795477875749323100	/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/project41_autogen/mocs_compilation.cpp	f7a7034de85e09dc
-354	1935	1795477875762332000	CMakeFiles/project41.dir/src/main.cpp.o	5b292df3818ddbf4
-354	2332	1795477875761946300	CMakeFiles/project41.dir/project41_autogen/mocs_compilation.cpp.o	b90e40725c410492
-7	49	1795478038412198500	project41_autogen/timestamp	f7a7034de85e09dc
-7	49	1795478038412198500	project41_autogen/mocs_compilation.cpp	f7a7034de85e09dc
-7	49	1795478038412198500	/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/project41_autogen/timestamp	f7a7034de85e09dc
-7	49	1795478038412198500	/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/project41_autogen/mocs_compilation.cpp	f7a7034de85e09dc
-50	2902	1795478038455469000	CMakeFiles/project41.dir/src/ui/mainwindow.cpp.o	10a7d449adf6d861
-2902	3543	1795478041307037400	project41	89ed03ad09dcaeee
+2	198	1795991897340880151	project41_autogen/timestamp	ba68322eb4624f3f
+2	198	1795991897340880151	project41_autogen/mocs_compilation.cpp	ba68322eb4624f3f
+2	198	1795991897340880151	/home/dullahan/Projects/project41/build/Desktop_Debug/project41_autogen/timestamp	ba68322eb4624f3f
+2	198	1795991897340880151	/home/dullahan/Projects/project41/build/Desktop_Debug/project41_autogen/mocs_compilation.cpp	ba68322eb4624f3f
+203	1075	1795991897356669220	CMakeFiles/project41.dir/src/processing/blendinterpolator.cpp.o	49239b3a6aa34713
+203	1255	1795991897357264628	CMakeFiles/project41.dir/src/input/videoreader.cpp.o	25b809a66f0474ff
+203	1292	1795991897357386572	CMakeFiles/project41.dir/src/input/videoselection.cpp.o	a7e331a8be0c7616
+202	1628	1795991897356512060	CMakeFiles/project41.dir/src/ui/frameview.cpp.o	6e18f53336648671
+202	1793	1795991897355958359	CMakeFiles/project41.dir/src/main.cpp.o	40d73f5483643329
+202	1897	1795991897356341796	CMakeFiles/project41.dir/src/ui/algorithmpreviewrow.cpp.o	725ce229f4d9c155
+203	1993	1795991897356928428	CMakeFiles/project41.dir/src/runners/riferunner.cpp.o	bf44cf00185be4a1
+202	2072	1795991897355771133	CMakeFiles/project41.dir/project41_autogen/mocs_compilation.cpp.o	31dcabec4b10720
+203	2349	1795991897357156298	CMakeFiles/project41.dir/src/ui/videoinputdialog.cpp.o	ae6333e889f1fe7f
+202	2897	1795991897356132470	CMakeFiles/project41.dir/src/ui/mainwindow.cpp.o	eabe4c32327fba32
+2897	3278	1795991900051211106	project41	89ed03ad09dcaeee
+4	40	1795992216786720093	project41_autogen/timestamp	ba68322eb4624f3f
+4	40	1795992216786720093	project41_autogen/mocs_compilation.cpp	ba68322eb4624f3f
+4	40	1795992216786720093	/home/dullahan/Projects/project41/build/Desktop_Debug/project41_autogen/timestamp	ba68322eb4624f3f
+4	40	1795992216786720093	/home/dullahan/Projects/project41/build/Desktop_Debug/project41_autogen/mocs_compilation.cpp	ba68322eb4624f3f
+5	1905	1795992226589408316	CMakeFiles/project41.dir/src/ui/mainwindow.cpp.o	eabe4c32327fba32
+1905	2276	1795992228489347888	project41	89ed03ad09dcaeee
+4	190	1795993662768286563	project41_autogen/timestamp	ba68322eb4624f3f
+4	190	1795993662768286563	project41_autogen/mocs_compilation.cpp	ba68322eb4624f3f
+4	190	1795993662768286563	/home/dullahan/Projects/project41/build/Desktop_Debug/project41_autogen/timestamp	ba68322eb4624f3f
+4	190	1795993662768286563	/home/dullahan/Projects/project41/build/Desktop_Debug/project41_autogen/mocs_compilation.cpp	ba68322eb4624f3f
+190	1380	1795993662780154652	CMakeFiles/project41.dir/src/main.cpp.o	40d73f5483643329
+190	1668	1795993662780474802	CMakeFiles/project41.dir/src/ui/algorithmpreviewrow.cpp.o	725ce229f4d9c155
+190	1739	1795993662779860990	CMakeFiles/project41.dir/project41_autogen/mocs_compilation.cpp.o	31dcabec4b10720
+191	1942	1795993662780771389	CMakeFiles/project41.dir/src/ui/videoinputdialog.cpp.o	ae6333e889f1fe7f
+190	2525	1795993662780311551	CMakeFiles/project41.dir/src/ui/mainwindow.cpp.o	eabe4c32327fba32
+5	35	1795993800753921366	project41_autogen/timestamp	ba68322eb4624f3f
+5	35	1795993800753921366	project41_autogen/mocs_compilation.cpp	ba68322eb4624f3f
+5	35	1795993800753921366	/home/dullahan/Projects/project41/build/Desktop_Debug/project41_autogen/timestamp	ba68322eb4624f3f
+5	35	1795993800753921366	/home/dullahan/Projects/project41/build/Desktop_Debug/project41_autogen/mocs_compilation.cpp	ba68322eb4624f3f
+35	1184	1795993800784265345	CMakeFiles/project41.dir/src/ui/frameview.cpp.o	6e18f53336648671
+1184	1572	1795993801931884137	project41	89ed03ad09dcaeee
+3	171	1795994698510440960	project41_autogen/timestamp	ba68322eb4624f3f
+3	171	1795994698510440960	project41_autogen/mocs_compilation.cpp	ba68322eb4624f3f
+3	171	1795994698510440960	/home/dullahan/Projects/project41/build/Desktop_Debug/project41_autogen/timestamp	ba68322eb4624f3f
+3	171	1795994698510440960	/home/dullahan/Projects/project41/build/Desktop_Debug/project41_autogen/mocs_compilation.cpp	ba68322eb4624f3f
+172	1382	1795994698519440672	CMakeFiles/project41.dir/src/main.cpp.o	40d73f5483643329
+172	1432	1795994698520335936	CMakeFiles/project41.dir/src/ui/frameview.cpp.o	6e18f53336648671
+172	1653	1795994698520124626	CMakeFiles/project41.dir/src/ui/algorithmpreviewrow.cpp.o	725ce229f4d9c155
+171	1724	1795994698519396504	CMakeFiles/project41.dir/project41_autogen/mocs_compilation.cpp.o	31dcabec4b10720
+173	1946	1795994698520440640	CMakeFiles/project41.dir/src/ui/videoinputdialog.cpp.o	ae6333e889f1fe7f
+172	2516	1795994698519923565	CMakeFiles/project41.dir/src/ui/mainwindow.cpp.o	eabe4c32327fba32
+2516	2905	1795994700863365585	project41	89ed03ad09dcaeee
+5	38	1795994866653054630	project41_autogen/timestamp	ba68322eb4624f3f
+5	38	1795994866653054630	project41_autogen/mocs_compilation.cpp	ba68322eb4624f3f
+5	38	1795994866653054630	/home/dullahan/Projects/project41/build/Desktop_Debug/project41_autogen/timestamp	ba68322eb4624f3f
+5	38	1795994866653054630	/home/dullahan/Projects/project41/build/Desktop_Debug/project41_autogen/mocs_compilation.cpp	ba68322eb4624f3f
+38	1232	1795994866687169893	CMakeFiles/project41.dir/src/ui/frameview.cpp.o	6e18f53336648671
+38	2260	1795994866686817313	CMakeFiles/project41.dir/src/ui/mainwindow.cpp.o	eabe4c32327fba32
+2260	2648	1795994868907982395	project41	89ed03ad09dcaeee

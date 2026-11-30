@@ -60,7 +60,26 @@ void AlgorithmPreviewRow::updateFrames() {
 
         const PreviewFrame &item = frames[index];
 
-        view->setImage(item.frame);
+        QImage previous;
+        QImage next;
+
+        if (onionSkinEnabled && !item.isOriginal && !item.frame.isNull()) {
+            for (int i = index - 1; i >= 0; --i) {
+                if (frames[i].isOriginal) {
+                    previous = frames[i].frame;
+                    break;
+                }
+            }
+
+            for (int i = index + 1; i < frames.size(); ++i) {
+                if (frames[i].isOriginal) {
+                    next = frames[i].frame;
+                    break;
+                }
+            }
+        }
+
+        view->setImage(item.frame, previous, next, onionBalance);
 
         if (item.frame.isNull()) {
             caption->setText("Pending");
@@ -115,4 +134,10 @@ void AlgorithmPreviewRow::setCaptionVisible(bool visible) {
     ui->frame1Label->setVisible(visible);
     ui->frame2Label->setVisible(visible);
     ui->frame3Label->setVisible(visible);
+}
+
+void AlgorithmPreviewRow::setOnionSkinEnabled(bool enabled, double balance) {
+    onionSkinEnabled = enabled;
+    onionBalance = balance;
+    updateFrames();
 }

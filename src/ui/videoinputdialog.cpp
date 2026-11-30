@@ -15,7 +15,7 @@ VideoInputDialog::VideoInputDialog(QWidget *parent)
     ui->setupUi(this);
 
     ui->nextFrameButton->setEnabled(false);
-    ui->keepEverySpinBox->setEnabled(false);
+    ui->keepEveryComboBox->setEnabled(false);
     ui->positionFrameSpinBox->setEnabled(false);
     ui->sourceFrameSlider->setEnabled(false);
     ui->setStartButton->setEnabled(false);
@@ -100,7 +100,7 @@ VideoInputDialog::VideoInputDialog(QWidget *parent)
 
         ui->setStartButton->setEnabled(false);
         ui->setEndButton->setEnabled(false);
-        ui->keepEverySpinBox->setEnabled(false);
+        ui->keepEveryComboBox->setEnabled(false);
         ui->positionTimeEdit->setTime(QTime(0, 0, 0));
 
         ui->sourceFrameSlider->setEnabled(false);
@@ -270,9 +270,8 @@ void VideoInputDialog::displayFrame(const VideoFrame &frame) {
 void VideoInputDialog::updateSelection() {
     const bool valid = startFrameIndex >= 0
                        && endFrameIndex > startFrameIndex;
-
     ui->useSelectionButton->setEnabled(valid);
-    ui->keepEverySpinBox->setEnabled(valid);
+    ui->keepEveryComboBox->setEnabled(valid);
 }
 
 
@@ -282,7 +281,7 @@ VideoSelection VideoInputDialog::selection() const {
     result.path = videoPath;
     result.startFrameIndex = startFrameIndex;
     result.endFrameIndex = endFrameIndex;
-    result.keepEvery = ui->keepEverySpinBox->value();
+    result.keepEvery = ui->keepEveryComboBox->currentText().toInt();
 
     return result;
 }

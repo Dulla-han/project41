@@ -14,6 +14,7 @@
 #include <QVBoxLayout>
 #include <QFutureWatcher>
 #include <QtConcurrentRun>
+#include <QCheckBox>
 
 MainWindow::MainWindow(QWidget *parent)
     : QMainWindow(parent)
@@ -155,6 +156,24 @@ MainWindow::MainWindow(QWidget *parent)
     //ALGORITHM RUN SETUP
     connect(ui->runButton, &QPushButton::clicked,
             this, &MainWindow::runExperiment);
+
+    //ONION SKIN CHECKBOX SETUP
+    auto updateOnionSkin = [this]() {
+        const bool enabled = ui->onionSkinCheckBox->isChecked();
+        const double balance = ui->onionSkinSlider->value() / 100.0;
+
+        ui->onionSkinSlider->setEnabled(enabled);
+        blendRow->setOnionSkinEnabled(enabled, balance);
+        rifeRow->setOnionSkinEnabled(enabled, balance);
+    };
+
+    connect(ui->onionSkinCheckBox, &QCheckBox::toggled,
+            this, updateOnionSkin);
+
+    connect(ui->onionSkinSlider, &QSlider::valueChanged,
+            this, updateOnionSkin);
+
+    updateOnionSkin();
 }
 
 MainWindow::~MainWindow()

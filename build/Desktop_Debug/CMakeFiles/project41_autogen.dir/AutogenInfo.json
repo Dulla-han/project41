@@ -1,19 +1,73 @@
 {
-	"BUILD_DIR" : "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/project41_autogen",
-	"CMAKE_BINARY_DIR" : "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug",
-	"CMAKE_CURRENT_BINARY_DIR" : "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug",
-	"CMAKE_CURRENT_SOURCE_DIR" : "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41",
+	"BUILD_DIR" : "/home/dullahan/Projects/project41/build/Desktop_Debug/project41_autogen",
+	"CMAKE_BINARY_DIR" : "/home/dullahan/Projects/project41/build/Desktop_Debug",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/dullahan/Projects/project41/build/Desktop_Debug",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/dullahan/Projects/project41",
 	"CMAKE_EXECUTABLE" : "/usr/bin/cmake",
 	"CMAKE_LIST_FILES" : 
 	[
-		"/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/CMakeLists.txt",
-		"/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/.qtcreator/cmake-helper/qtcreator-project.cmake",
-		"/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/.qtcreator/cmake-helper/package-manager.cmake",
-		"/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/4.3.0/CMakeSystem.cmake",
-		"/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake",
+		"/home/dullahan/Projects/project41/CMakeLists.txt",
+		"/home/dullahan/Projects/project41/build/Desktop_Debug/.qtcreator/cmake-helper/qtcreator-project.cmake",
+		"/home/dullahan/Projects/project41/build/Desktop_Debug/.qtcreator/cmake-helper/package-manager.cmake",
+		"/usr/share/cmake/Modules/CMakeDetermineSystem.cmake",
+		"/usr/share/cmake/Modules/CMakeSystem.cmake.in",
+		"/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/4.3.0/CMakeSystem.cmake",
+		"/home/dullahan/Projects/project41/build/Desktop_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake",
 		"/usr/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake",
 		"/usr/share/cmake/Modules/Platform/Linux-Initialize.cmake",
-		"/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/4.3.0/CMakeCXXCompiler.cmake",
+		"/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake",
+		"/usr/share/cmake/Modules/CMakeDetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Platform/Linux-Determine-CXX.cmake",
+		"/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake",
+		"/usr/share/cmake/Modules/CMakeCompilerIdDetection.cmake",
+		"/usr/share/cmake/Modules/Compiler/ADSP-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/ARMCC-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/ARMClang-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/AppleClang-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/Clang-DetermineCompilerInternal.cmake",
+		"/usr/share/cmake/Modules/Compiler/Borland-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/Clang-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/Clang-DetermineCompilerInternal.cmake",
+		"/usr/share/cmake/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/Cray-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/CrayClang-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/Diab-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/Embarcadero-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/Fujitsu-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/GHS-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/HP-CXX-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/IAR-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/IBMClang-CXX-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/Intel-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/LCC-CXX-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/MSVC-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/NVHPC-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/NVIDIA-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/OrangeC-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/PGI-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/PathScale-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/Renesas-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/SCO-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/TI-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/TIClang-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/Tasking-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake",
+		"/usr/share/cmake/Modules/Compiler/Watcom-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/XL-CXX-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake",
+		"/usr/share/cmake/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake",
+		"/usr/share/cmake/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake",
+		"/usr/share/cmake/Modules/CMakeFindBinUtils.cmake",
+		"/usr/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake",
+		"/usr/share/cmake/Modules/CMakeCXXCompiler.cmake.in",
+		"/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/4.3.0/CMakeCXXCompiler.cmake",
 		"/usr/share/cmake/Modules/CMakeSystemSpecificInformation.cmake",
 		"/usr/share/cmake/Modules/CMakeGenericSystem.cmake",
 		"/usr/share/cmake/Modules/CMakeInitializeConfigs.cmake",
@@ -27,6 +81,20 @@
 		"/usr/share/cmake/Modules/Platform/Linux-GNU-CXX.cmake",
 		"/usr/share/cmake/Modules/Platform/Linux-GNU.cmake",
 		"/usr/share/cmake/Modules/CMakeCommonLanguageInclude.cmake",
+		"/usr/share/cmake/Modules/CMakeTestCXXCompiler.cmake",
+		"/usr/share/cmake/Modules/CMakeTestCompilerCommon.cmake",
+		"/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake",
+		"/usr/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake",
+		"/usr/share/cmake/Modules/CMakeParseImplicitIncludeInfo.cmake",
+		"/usr/share/cmake/Modules/CMakeParseImplicitLinkInfo.cmake",
+		"/usr/share/cmake/Modules/CMakeParseLibraryArchitecture.cmake",
+		"/usr/share/cmake/Modules/CMakeTestCompilerCommon.cmake",
+		"/usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp",
+		"/usr/share/cmake/Modules/CMakeDetermineCompilerSupport.cmake",
+		"/usr/share/cmake/Modules/Internal/FeatureTesting.cmake",
+		"/usr/share/cmake/Modules/Compiler/GNU-CXX-CXXImportStd.cmake",
+		"/usr/share/cmake/Modules/CMakeCXXCompiler.cmake.in",
+		"/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/4.3.0/CMakeCXXCompiler.cmake",
 		"/usr/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake",
 		"/usr/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake",
 		"/usr/share/cmake/Modules/Linker/GNU-CXX.cmake",
@@ -34,6 +102,8 @@
 		"/usr/share/cmake/Modules/Platform/Linker/Linux-GNU-CXX.cmake",
 		"/usr/share/cmake/Modules/Platform/Linker/Linux-GNU.cmake",
 		"/usr/share/cmake/Modules/Platform/Linker/GNU.cmake",
+		"/usr/share/cmake/Modules/Internal/CMakeInspectCXXLinker.cmake",
+		"/usr/share/cmake/Modules/CMakeCXXCompiler.cmake.in",
 		"/usr/lib64/cmake/Qt6Widgets/Qt6WidgetsConfigVersion.cmake",
 		"/usr/lib64/cmake/Qt6Widgets/Qt6WidgetsConfigVersionImpl.cmake",
 		"/usr/lib64/cmake/Qt6Widgets/Qt6WidgetsConfig.cmake",
@@ -532,64 +602,64 @@
 		"/usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake",
 		"/usr/share/cmake/Modules/FindPackageMessage.cmake"
 	],
-	"CMAKE_SOURCE_DIR" : "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41",
+	"CMAKE_SOURCE_DIR" : "/home/dullahan/Projects/project41",
 	"CROSS_CONFIG" : false,
-	"DEP_FILE" : "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/project41_autogen/deps",
+	"DEP_FILE" : "/home/dullahan/Projects/project41/build/Desktop_Debug/project41_autogen/deps",
 	"DEP_FILE_RULE_NAME" : "project41_autogen/timestamp",
 	"HEADERS" : 
 	[
 		[
-			"/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/src/input/videoreader.h",
+			"/home/dullahan/Projects/project41/src/input/videoreader.h",
 			"MU",
 			"NNGSYZYP4R/moc_videoreader.cpp",
 			null
 		],
 		[
-			"/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/src/input/videoselection.h",
+			"/home/dullahan/Projects/project41/src/input/videoselection.h",
 			"MU",
 			"NNGSYZYP4R/moc_videoselection.cpp",
 			null
 		],
 		[
-			"/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/src/processing/blendinterpolator.h",
+			"/home/dullahan/Projects/project41/src/processing/blendinterpolator.h",
 			"MU",
 			"5QWKTM5RRA/moc_blendinterpolator.cpp",
 			null
 		],
 		[
-			"/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/src/runners/riferunner.h",
+			"/home/dullahan/Projects/project41/src/runners/riferunner.h",
 			"MU",
 			"NQNMJNCMPN/moc_riferunner.cpp",
 			null
 		],
 		[
-			"/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/src/ui/algorithmpreviewrow.h",
+			"/home/dullahan/Projects/project41/src/ui/algorithmpreviewrow.h",
 			"MU",
 			"YPKJ5OE7LN/moc_algorithmpreviewrow.cpp",
 			null
 		],
 		[
-			"/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/src/ui/frameview.h",
+			"/home/dullahan/Projects/project41/src/ui/frameview.h",
 			"MU",
 			"YPKJ5OE7LN/moc_frameview.cpp",
 			null
 		],
 		[
-			"/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/src/ui/mainwindow.h",
+			"/home/dullahan/Projects/project41/src/ui/mainwindow.h",
 			"MU",
 			"YPKJ5OE7LN/moc_mainwindow.cpp",
 			null
 		],
 		[
-			"/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/src/ui/videoinputdialog.h",
+			"/home/dullahan/Projects/project41/src/ui/videoinputdialog.h",
 			"MU",
 			"YPKJ5OE7LN/moc_videoinputdialog.cpp",
 			null
 		]
 	],
 	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
-	"INCLUDE_DIR" : "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/project41_autogen/include",
-	"MOC_COMPILATION_FILE" : "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/project41_autogen/mocs_compilation.cpp",
+	"INCLUDE_DIR" : "/home/dullahan/Projects/project41/build/Desktop_Debug/project41_autogen/include",
+	"MOC_COMPILATION_FILE" : "/home/dullahan/Projects/project41/build/Desktop_Debug/project41_autogen/mocs_compilation.cpp",
 	"MOC_DEFINITIONS" : 
 	[
 		"QT_CONCURRENT_LIB",
@@ -607,9 +677,9 @@
 	],
 	"MOC_INCLUDES" : 
 	[
-		"/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/src",
-		"/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/src/ui",
-		"/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/src/processing",
+		"/home/dullahan/Projects/project41/src",
+		"/home/dullahan/Projects/project41/src/ui",
+		"/home/dullahan/Projects/project41/src/processing",
 		"/usr/include/qt6/QtCore",
 		"/usr/include/qt6",
 		"/usr/lib64/qt6/mkspecs/linux-g++",
@@ -644,61 +714,49 @@
 		"-E",
 		"/usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp"
 	],
-	"MOC_PREDEFS_FILE" : "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/project41_autogen/moc_predefs.h",
+	"MOC_PREDEFS_FILE" : "/home/dullahan/Projects/project41/build/Desktop_Debug/project41_autogen/moc_predefs.h",
 	"MOC_RELAXED_MODE" : false,
 	"MOC_SKIP" : [],
 	"MULTI_CONFIG" : false,
 	"PARALLEL" : 8,
-	"PARSE_CACHE_FILE" : "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/project41_autogen.dir/ParseCache.txt",
+	"PARSE_CACHE_FILE" : "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/project41_autogen.dir/ParseCache.txt",
 	"QT_MOC_EXECUTABLE" : "/usr/lib64/qt6/libexec/moc",
 	"QT_UIC_EXECUTABLE" : "/usr/lib64/qt6/libexec/uic",
 	"QT_VERSION_MAJOR" : 6,
 	"QT_VERSION_MINOR" : 11,
-	"SETTINGS_FILE" : "/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/build/Desktop_Debug/CMakeFiles/project41_autogen.dir/AutogenUsed.txt",
+	"SETTINGS_FILE" : "/home/dullahan/Projects/project41/build/Desktop_Debug/CMakeFiles/project41_autogen.dir/AutogenUsed.txt",
 	"SOURCES" : 
 	[
 		[
-			"/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/src/input/videoreader.cpp",
+			"/home/dullahan/Projects/project41/src/input/videoreader.cpp",
 			"MU",
 			null
 		],
 		[
-			"/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/src/input/videoselection.cpp",
+			"/home/dullahan/Projects/project41/src/input/videoselection.cpp",
+			"MU",
+			null
+		],
+		[ "/home/dullahan/Projects/project41/src/main.cpp", "MU", null ],
+		[
+			"/home/dullahan/Projects/project41/src/processing/blendinterpolator.cpp",
 			"MU",
 			null
 		],
 		[
-			"/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/src/main.cpp",
+			"/home/dullahan/Projects/project41/src/runners/riferunner.cpp",
 			"MU",
 			null
 		],
 		[
-			"/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/src/processing/blendinterpolator.cpp",
+			"/home/dullahan/Projects/project41/src/ui/algorithmpreviewrow.cpp",
 			"MU",
 			null
 		],
+		[ "/home/dullahan/Projects/project41/src/ui/frameview.cpp", "MU", null ],
+		[ "/home/dullahan/Projects/project41/src/ui/mainwindow.cpp", "MU", null ],
 		[
-			"/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/src/runners/riferunner.cpp",
-			"MU",
-			null
-		],
-		[
-			"/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/src/ui/algorithmpreviewrow.cpp",
-			"MU",
-			null
-		],
-		[
-			"/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/src/ui/frameview.cpp",
-			"MU",
-			null
-		],
-		[
-			"/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/src/ui/mainwindow.cpp",
-			"MU",
-			null
-		],
-		[
-			"/run/media/dullahan/OS/Users/kubi/Magic/CVUT/Bakadan Kul/project41/src/ui/videoinputdialog.cpp",
+			"/home/dullahan/Projects/project41/src/ui/videoinputdialog.cpp",
 			"MU",
 			null
 		]
