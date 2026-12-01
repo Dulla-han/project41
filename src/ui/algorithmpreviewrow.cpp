@@ -1,8 +1,11 @@
 #include "algorithmpreviewrow.h"
 #include "ui_algorithmpreviewrow.h"
+#include "blendinterpolator.h"
 
 #include <QResizeEvent>
 #include <algorithm>
+#include <QColor>
+#include <cmath>
 
 AlgorithmPreviewRow::AlgorithmPreviewRow(QWidget *parent)
     : QWidget(parent)
@@ -10,6 +13,67 @@ AlgorithmPreviewRow::AlgorithmPreviewRow(QWidget *parent)
 {
     ui->setupUi(this);
 }
+
+namespace {
+
+    //calculates mean absolute RGB error at the original image resolution
+    //zero error is black, incresing error moves from blue towards red
+QImage makeDifferenceMap(
+    const QImage &generated,
+    const QImage &reference,
+    double gain)
+{
+
+    if (generated.isNull() || reference.isNull() ||
+        generated.size() != reference.size()) {
+        return QImage{};
+    }
+
+    const QImage first = generated.convertToFormat(QImage::Format_RGB32);
+    const QImage second = reference.convertToFormat(QImage::Format_RGB32);
+
+    QImage result(first.size(), QImage::Format_RGB32);
+
+    if (result.isNull()) {
+        return QImage{};
+    }
+
+    for (int y = 0; y < first.height(); y++) {
+        const QRgb *a = reinterpret_cast<const QRgb *> (first.constScanLine(y));
+        const QRgb *b = reinterpret_cast<const QRgb *> (second.constScanLine(y));
+
+        QRgb *output = reinterpret_cast<QRgb *> (result.scanLine(y));
+
+        for (int x = 0; x < first.width(); ++x) {
+            const double error = (
+                std::abs(qRed(a[x]) - qRed(b[x])) +
+                std::abs(qGreen(a[x]) - qGreen(b[x])) +
+                std::abs(qBlue(a[x]) - qBlue(b[x]))
+                ) / (3.0 * 255.0);
+
+            const double level = std::clamp(error * gain, 0.0, 1.0);
+
+            const QColor color = QColor::fromHsvF(
+                (1.0 - level) * 2.0 / 3.0,
+                1.0,
+                std::min(1.0, level * 4.0));
+
+            output[x] = color.rgb();
+        }
+    }
+
+    return result;
+}
+
+QImage makeReferenceTransition(
+    const QImage &generated,
+    const QImage &reference,
+    double opacity) {
+
+    return interpolateBlend(generated, reference, std::clamp(opacity, 0.0, 1.0));
+}
+}
+
 
 AlgorithmPreviewRow::~AlgorithmPreviewRow()
 {
@@ -87,6 +151,35 @@ void AlgorithmPreviewRow::updateFrames() {
             continue;
         }
 
+        if ((differenceMapEnabled || referenceTransitionEnabled) && !item.isOriginal) {
+            if (item.reference.isNull()) {
+                view->setImage(QImage{});
+                view->setText("No reference frame");
+                caption->setText("Interpolated | No reference");
+                continue;
+            }
+
+            const QImage comparison = differenceMapEnabled
+                                          ?
+                                          makeDifferenceMap(
+                                                item.frame, item.reference, differenceGain)
+                                          :
+                                          makeReferenceTransition(
+                                                item.frame, item.reference, referenceOpacity);
+
+            view->setImage(comparison);
+
+            if (comparison.isNull()) {
+                view->setText("Unable to compare frames");
+                caption->setText("Comparison unavailable");
+            } else {
+                caption->setText(differenceMapEnabled ?
+                "Difference Map" : "Reference Transition");
+            }
+
+            continue;
+        }
+
         if (index == 0) {
             caption->setText("Start Frame");
         } else if (index == frames.size() - 1) {
@@ -139,5 +232,19 @@ void AlgorithmPreviewRow::setCaptionVisible(bool visible) {
 void AlgorithmPreviewRow::setOnionSkinEnabled(bool enabled, double balance) {
     onionSkinEnabled = enabled;
     onionBalance = balance;
+    updateFrames();
+}
+
+void AlgorithmPreviewRow::setDifferenceMapEnabled(bool enabled, double gain) {
+    differenceMapEnabled = enabled;
+    differenceGain = gain;
+
+    updateFrames();
+}
+
+void AlgorithmPreviewRow::setReferenceEnabled(bool enabled, double opacity) {
+    referenceTransitionEnabled = enabled;
+    referenceOpacity = opacity;
+
     updateFrames();
 }

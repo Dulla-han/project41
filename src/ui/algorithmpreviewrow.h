@@ -9,6 +9,7 @@
 //stores the image and whether it comes from original input
 struct PreviewFrame {
     QImage frame;
+    QImage reference;
     bool isOriginal=false;
 };
 
@@ -28,6 +29,8 @@ public:
     void setFirstVisibleFrame(int index);
     void setCaptionVisible(bool visible);
     void setOnionSkinEnabled(bool enabled, double balance = 0.5);
+    void setDifferenceMapEnabled(bool enabled, double gain = 4.0);
+    void setReferenceEnabled(bool enabled, double opacity = 0.5);
 
 protected:
     void resizeEvent(QResizeEvent *event) override;
@@ -42,6 +45,12 @@ private:
 
     bool onionSkinEnabled = false;
     double onionBalance = 0.5;
+
+    bool differenceMapEnabled = false;
+    double differenceGain = 4.0;
+
+    bool referenceTransitionEnabled = false;
+    double referenceOpacity = 0.5;
 };
 
 #endif // ALGORITHMPREVIEWROW_H

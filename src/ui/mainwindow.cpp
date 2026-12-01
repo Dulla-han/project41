@@ -15,6 +15,7 @@
 #include <QFutureWatcher>
 #include <QtConcurrentRun>
 #include <QCheckBox>
+#include <cmath>
 
 MainWindow::MainWindow(QWidget *parent)
     : QMainWindow(parent)
@@ -40,7 +41,7 @@ MainWindow::MainWindow(QWidget *parent)
                 const int offset = rifePairIndex * runMultiplier;
 
                 for (int step = 1; step < runMultiplier; ++step) {
-                    rifePreviewFrames[offset + step] = PreviewFrame{frames[step], false};
+                    rifePreviewFrames[offset + step].frame = frames[step];
                 }
 
                 rifeRow->setFrames(rifePreviewFrames);
@@ -157,7 +158,7 @@ MainWindow::MainWindow(QWidget *parent)
     connect(ui->runButton, &QPushButton::clicked,
             this, &MainWindow::runExperiment);
 
-    //ONION SKIN CHECKBOX SETUP
+    //ONION SKIN SETUP
     auto updateOnionSkin = [this]() {
         const bool enabled = ui->onionSkinCheckBox->isChecked();
         const double balance = ui->onionSkinSlider->value() / 100.0;
@@ -174,6 +175,43 @@ MainWindow::MainWindow(QWidget *parent)
             this, updateOnionSkin);
 
     updateOnionSkin();
+
+    //DIFFERENCE MAP SETUP
+    auto updateDifferenceMap = [this]() {
+        const bool enabled = ui->differenceMapCheckBox->isChecked();
+        const double gain = ui->differenceGainSlider->value();
+        ui->differenceGainSlider->setEnabled(enabled);
+
+        blendRow->setDifferenceMapEnabled(enabled, gain);
+        rifeRow->setDifferenceMapEnabled(enabled, gain);
+    };
+
+    connect(ui->differenceMapCheckBox, &QCheckBox::toggled,
+            this, updateDifferenceMap);
+
+    connect(ui->differenceGainSlider, &QSlider::valueChanged,
+            this, updateDifferenceMap);
+
+    updateDifferenceMap();
+
+    //REFERENCE TRANSITION SETUP
+    auto updateReferenceTransition = [this]() {
+        const bool enabled = ui->referenceTransitionCheckBox->isChecked();
+        const double opacity = ui->referenceOpacitySlider->value() / 100.0;
+
+        ui->referenceOpacitySlider->setEnabled(enabled);
+
+        blendRow->setReferenceEnabled(enabled, opacity);
+        rifeRow->setReferenceEnabled(enabled, opacity);
+    };
+
+    connect(ui->referenceTransitionCheckBox, &QCheckBox::toggled,
+            this, updateReferenceTransition);
+
+    connect(ui->referenceOpacitySlider, &QSlider::valueChanged,
+            this, updateReferenceTransition);
+
+    updateReferenceTransition();
 }
 
 MainWindow::~MainWindow()
@@ -285,22 +323,54 @@ void MainWindow::runExperiment() {
         //and intermediate positions
         //its ending original belongs to the following interval
         //so its not duplicated
-        previewFrames.append(PreviewFrame{first, true});
-        rifePreviewFrames.append(PreviewFrame{first, true});
+        previewFrames.append(PreviewFrame{first, QImage{}, true});
+        rifePreviewFrames.append(PreviewFrame{first, QImage{}, true});
 
         for (int step = 1; step < runMultiplier; ++step) {
             const double t = static_cast<double>(step) / runMultiplier;
 
-            previewFrames.append(PreviewFrame{
-                interpolateBlend(first, last, t), false
-            });
+            QImage reference;
 
-            rifePreviewFrames.append(PreviewFrame{});
+            //matching the reference images based on timestamps
+            if(!videoSequence.inputPositions.isEmpty()) {
+                const qint64 firstPosition = videoSequence.inputPositions[pair];
+                const qint64 lastPosition = videoSequence.inputPositions[pair + 1];
+
+                const double firstTime = videoSequence.originals[firstPosition].timeSeconds;
+                const double lastTime = videoSequence.originals[lastPosition].timeSeconds;
+
+                if (firstTime >= 0.0 && lastTime > firstTime) {
+                    const double targetTime = firstTime + t * (lastTime - firstTime);
+
+                    for (qint64 pos = firstPosition + 1; pos < lastPosition; ++pos) {
+                        const VideoFrame &original = videoSequence.originals[pos];
+
+                        if (original.timeSeconds >= 0.0 && std::abs(original.timeSeconds - targetTime) <= 0.000001) {
+                            reference = original.image;
+                            break;
+                        }
+                    }
+                }
+            }
+
+            previewFrames.append(
+                PreviewFrame {
+                    interpolateBlend(first, last, t),
+                    reference,
+                    false
+                });
+
+            rifePreviewFrames.append(
+                PreviewFrame {
+                    QImage{},
+                    reference,
+                    false
+                });
         }
     }
 
-    previewFrames.append(PreviewFrame{rifeInputs.last(), true});
-    rifePreviewFrames.append(PreviewFrame{rifeInputs.last(), true});
+    previewFrames.append(PreviewFrame{rifeInputs.last(), QImage{}, true});
+    rifePreviewFrames.append(PreviewFrame{rifeInputs.last(), QImage{}, true});
     blendRow->setFrames(previewFrames);
     rifeRow->setFrames(rifePreviewFrames);
 
@@ -336,8 +406,9 @@ void MainWindow::loadVideoSelection(const VideoSelection &selection) {
         ui->actionLoadVideo->setEnabled(true);
 
         if (!result.error.isEmpty()) {
-            ui->runButton->setEnabled(!startFrame.frame.isNull() &&
-                                      !endFrame.frame.isNull());
+            ui->runButton->setEnabled(videoSequence.inputPositions.size() >= 2 ||
+                                    (!startFrame.frame.isNull() &&
+                                    !endFrame.frame.isNull()));
 
             ui->statusbar->showMessage("Video loading failed", 5000);
 
@@ -378,7 +449,7 @@ void MainWindow::showVideoSequence() {
     previewFrames.reserve(videoSequence.inputPositions.size());
 
     for (const qint64 position : videoSequence.inputPositions) {
-        previewFrames.append(PreviewFrame{videoSequence.originals[position].image, true});
+        previewFrames.append(PreviewFrame{videoSequence.originals[position].image, QImage{}, true});
     }
 
     blendRow->setFrames(previewFrames);

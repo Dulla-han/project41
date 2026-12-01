@@ -41,7 +41,7 @@ public:
     QGridLayout *gridLayout;
     QWidget *settingsPanel;
     QPushButton *runButton;
-    QWidget *widget;
+    QWidget *layoutWidget;
     QHBoxLayout *horizontalLayout_3;
     QHBoxLayout *horizontalLayout_2;
     QLabel *interpolationMulLabel;
@@ -49,6 +49,12 @@ public:
     QVBoxLayout *verticalLayout_2;
     QCheckBox *onionSkinCheckBox;
     QSlider *onionSkinSlider;
+    QVBoxLayout *verticalLayout_5;
+    QCheckBox *differenceMapCheckBox;
+    QSlider *differenceGainSlider;
+    QVBoxLayout *verticalLayout_6;
+    QCheckBox *referenceTransitionCheckBox;
+    QSlider *referenceOpacitySlider;
     QWidget *resultsPanel;
     QVBoxLayout *verticalLayout;
     QHBoxLayout *ButtonHorizontalLayout;
@@ -79,7 +85,7 @@ public:
     {
         if (MainWindow->objectName().isEmpty())
             MainWindow->setObjectName("MainWindow");
-        MainWindow->resize(800, 600);
+        MainWindow->resize(1085, 708);
         MainWindow->setAutoFillBackground(false);
         actionLoadVideo = new QAction(MainWindow);
         actionLoadVideo->setObjectName("actionLoadVideo");
@@ -99,22 +105,28 @@ public:
 "}"));
         runButton = new QPushButton(settingsPanel);
         runButton->setObjectName("runButton");
-        runButton->setGeometry(QRect(700, 0, 80, 50));
+        runButton->setGeometry(QRect(940, 0, 121, 50));
+        QSizePolicy sizePolicy(QSizePolicy::Policy::Maximum, QSizePolicy::Policy::Fixed);
+        sizePolicy.setHorizontalStretch(0);
+        sizePolicy.setVerticalStretch(0);
+        sizePolicy.setHeightForWidth(runButton->sizePolicy().hasHeightForWidth());
+        runButton->setSizePolicy(sizePolicy);
         runButton->setMinimumSize(QSize(50, 50));
-        widget = new QWidget(settingsPanel);
-        widget->setObjectName("widget");
-        widget->setGeometry(QRect(10, 0, 334, 51));
-        horizontalLayout_3 = new QHBoxLayout(widget);
+        runButton->setLayoutDirection(Qt::LayoutDirection::LeftToRight);
+        layoutWidget = new QWidget(settingsPanel);
+        layoutWidget->setObjectName("layoutWidget");
+        layoutWidget->setGeometry(QRect(14, 0, 650, 51));
+        horizontalLayout_3 = new QHBoxLayout(layoutWidget);
         horizontalLayout_3->setObjectName("horizontalLayout_3");
         horizontalLayout_3->setContentsMargins(0, 0, 0, 0);
         horizontalLayout_2 = new QHBoxLayout();
         horizontalLayout_2->setObjectName("horizontalLayout_2");
-        interpolationMulLabel = new QLabel(widget);
+        interpolationMulLabel = new QLabel(layoutWidget);
         interpolationMulLabel->setObjectName("interpolationMulLabel");
 
         horizontalLayout_2->addWidget(interpolationMulLabel);
 
-        interpolationMulComboBox = new QComboBox(widget);
+        interpolationMulComboBox = new QComboBox(layoutWidget);
         interpolationMulComboBox->addItem(QString());
         interpolationMulComboBox->addItem(QString());
         interpolationMulComboBox->addItem(QString());
@@ -128,12 +140,12 @@ public:
 
         verticalLayout_2 = new QVBoxLayout();
         verticalLayout_2->setObjectName("verticalLayout_2");
-        onionSkinCheckBox = new QCheckBox(widget);
+        onionSkinCheckBox = new QCheckBox(layoutWidget);
         onionSkinCheckBox->setObjectName("onionSkinCheckBox");
 
         verticalLayout_2->addWidget(onionSkinCheckBox);
 
-        onionSkinSlider = new QSlider(widget);
+        onionSkinSlider = new QSlider(layoutWidget);
         onionSkinSlider->setObjectName("onionSkinSlider");
         onionSkinSlider->setMaximum(100);
         onionSkinSlider->setValue(50);
@@ -143,6 +155,43 @@ public:
 
 
         horizontalLayout_3->addLayout(verticalLayout_2);
+
+        verticalLayout_5 = new QVBoxLayout();
+        verticalLayout_5->setObjectName("verticalLayout_5");
+        differenceMapCheckBox = new QCheckBox(layoutWidget);
+        differenceMapCheckBox->setObjectName("differenceMapCheckBox");
+
+        verticalLayout_5->addWidget(differenceMapCheckBox);
+
+        differenceGainSlider = new QSlider(layoutWidget);
+        differenceGainSlider->setObjectName("differenceGainSlider");
+        differenceGainSlider->setMinimum(1);
+        differenceGainSlider->setMaximum(20);
+        differenceGainSlider->setValue(4);
+        differenceGainSlider->setOrientation(Qt::Orientation::Horizontal);
+
+        verticalLayout_5->addWidget(differenceGainSlider);
+
+
+        horizontalLayout_3->addLayout(verticalLayout_5);
+
+        verticalLayout_6 = new QVBoxLayout();
+        verticalLayout_6->setObjectName("verticalLayout_6");
+        referenceTransitionCheckBox = new QCheckBox(layoutWidget);
+        referenceTransitionCheckBox->setObjectName("referenceTransitionCheckBox");
+
+        verticalLayout_6->addWidget(referenceTransitionCheckBox);
+
+        referenceOpacitySlider = new QSlider(layoutWidget);
+        referenceOpacitySlider->setObjectName("referenceOpacitySlider");
+        referenceOpacitySlider->setMaximum(100);
+        referenceOpacitySlider->setValue(50);
+        referenceOpacitySlider->setOrientation(Qt::Orientation::Horizontal);
+
+        verticalLayout_6->addWidget(referenceOpacitySlider);
+
+
+        horizontalLayout_3->addLayout(verticalLayout_6);
 
 
         gridLayout->addWidget(settingsPanel, 1, 0, 1, 1);
@@ -188,16 +237,16 @@ public:
         previewScrollArea->setWidgetResizable(true);
         previewRowsContainer = new QWidget();
         previewRowsContainer->setObjectName("previewRowsContainer");
-        previewRowsContainer->setGeometry(QRect(0, 0, 744, 379));
+        previewRowsContainer->setGeometry(QRect(0, 0, 1029, 487));
         verticalLayout_4 = new QVBoxLayout(previewRowsContainer);
         verticalLayout_4->setObjectName("verticalLayout_4");
         algorithmPreview1 = new QWidget(previewRowsContainer);
         algorithmPreview1->setObjectName("algorithmPreview1");
-        QSizePolicy sizePolicy(QSizePolicy::Policy::Preferred, QSizePolicy::Policy::Expanding);
-        sizePolicy.setHorizontalStretch(0);
-        sizePolicy.setVerticalStretch(0);
-        sizePolicy.setHeightForWidth(algorithmPreview1->sizePolicy().hasHeightForWidth());
-        algorithmPreview1->setSizePolicy(sizePolicy);
+        QSizePolicy sizePolicy1(QSizePolicy::Policy::Preferred, QSizePolicy::Policy::Expanding);
+        sizePolicy1.setHorizontalStretch(0);
+        sizePolicy1.setVerticalStretch(0);
+        sizePolicy1.setHeightForWidth(algorithmPreview1->sizePolicy().hasHeightForWidth());
+        algorithmPreview1->setSizePolicy(sizePolicy1);
         algorithmPreview1->setMinimumSize(QSize(0, 130));
         algorithmPreview1->setMaximumSize(QSize(16777215, 16777215));
         horizontalLayout = new QHBoxLayout(algorithmPreview1);
@@ -267,7 +316,7 @@ public:
         MainWindow->setCentralWidget(centralwidget);
         menubar = new QMenuBar(MainWindow);
         menubar->setObjectName("menubar");
-        menubar->setGeometry(QRect(0, 0, 800, 26));
+        menubar->setGeometry(QRect(0, 0, 1085, 26));
         menuFile = new QMenu(menubar);
         menuFile->setObjectName("menuFile");
         menuLoad_Input = new QMenu(menuFile);
@@ -312,6 +361,8 @@ public:
         interpolationMulComboBox->setItemText(3, QCoreApplication::translate("MainWindow", "16x", nullptr));
 
         onionSkinCheckBox->setText(QCoreApplication::translate("MainWindow", "Onion skin", nullptr));
+        differenceMapCheckBox->setText(QCoreApplication::translate("MainWindow", "Difference Map", nullptr));
+        referenceTransitionCheckBox->setText(QCoreApplication::translate("MainWindow", "Reference Transition", nullptr));
         previewButton->setText(QCoreApplication::translate("MainWindow", "Preview", nullptr));
         benchmarkButton->setText(QCoreApplication::translate("MainWindow", "Benchmark", nullptr));
         algorithmNameLabel->setText(QCoreApplication::translate("MainWindow", "Blend", nullptr));

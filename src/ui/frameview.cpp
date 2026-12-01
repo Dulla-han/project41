@@ -84,6 +84,5 @@ void FrameView::setImage(const QImage &newImage,
     nextImage = next;
 
     onionBalance = qBound(0.0, balance, 1.0);
-
     update();
 }
