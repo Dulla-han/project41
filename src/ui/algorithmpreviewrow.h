@@ -29,7 +29,7 @@ public:
     void setFirstVisibleFrame(int index);
     void setCaptionVisible(bool visible);
     void setOnionSkinEnabled(bool enabled, double balance = 0.5);
-    void setDifferenceMapEnabled(bool enabled, double gain = 4.0);
+    void setDifferenceMapEnabled(bool enabled, double gain = 4.0, double maximumError = 255.0);
     void setReferenceEnabled(bool enabled, double opacity = 0.5);
 
 protected:
@@ -48,6 +48,7 @@ private:
 
     bool differenceMapEnabled = false;
     double differenceGain = 4.0;
+    double differenceMaximum = 255.0;
 
     bool referenceTransitionEnabled = false;
     double referenceOpacity = 0.5;

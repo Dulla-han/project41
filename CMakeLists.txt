@@ -45,6 +45,8 @@ qt_add_executable(project41
 
     src/input/videoselection.h
     src/input/videoselection.cpp
+    src/ui/algorithmbenchmarkcolumn.h src/ui/algorithmbenchmarkcolumn.cpp src/ui/algorithmbenchmarkcolumn.ui
+    src/processing/imagemetrics.h src/processing/imagemetrics.cpp
 )
 
 target_include_directories(project41 PRIVATE

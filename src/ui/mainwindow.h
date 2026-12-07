@@ -10,6 +10,7 @@
 #include "algorithmpreviewrow.h"
 
 class AlgorithmPreviewRow;
+class AlgorithmBenchmarkColumn;
 class RifeRunner;
 
 namespace Ui {
@@ -34,6 +35,10 @@ private:
     void showVideoSequence();
     //configures scrolling for three visible frames and returs to the start
     void configurePreviewSlider();
+    //calculates the mean of per-frame MAE values for each algorithm
+    void updateBenchmarkResults();
+    //applies the checkbox, gain adn shared scale to preview rows
+    void applyDifferenceMapSettings();
 
     QVector<PreviewFrame> previewFrames;
 
@@ -43,8 +48,10 @@ private:
     Ui::MainWindow *ui;
 
     AlgorithmPreviewRow *blendRow = nullptr;
+    AlgorithmBenchmarkColumn *blendBenchmark = nullptr;
 
     AlgorithmPreviewRow *rifeRow = nullptr;
+    AlgorithmBenchmarkColumn *rifeBenchmark = nullptr;
     RifeRunner *rifeRunner = nullptr;
     QVector<QImage> rifeInputs;
     QVector<PreviewFrame> rifePreviewFrames;
@@ -52,6 +59,10 @@ private:
     int rifePairIndex = 0;
 
     int runMultiplier = 2;
+
+    //uses the full 0-255 range until experiment finishes
+    //afterwards contains the worst pixel error across both algorithms
+    double sharedDifferenceMaximum = 255.0;
 
     VideoSelection videoSelection;
     VideoSequence videoSequence;

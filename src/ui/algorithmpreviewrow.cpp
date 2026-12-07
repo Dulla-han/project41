@@ -18,10 +18,10 @@ namespace {
 
     //calculates mean absolute RGB error at the original image resolution
     //zero error is black, incresing error moves from blue towards red
-QImage makeDifferenceMap(
-    const QImage &generated,
-    const QImage &reference,
-    double gain)
+QImage makeDifferenceMap(const QImage &generated,
+                         const QImage &reference,
+                         double gain,
+                         double maximumError)
 {
 
     if (generated.isNull() || reference.isNull() ||
@@ -49,9 +49,11 @@ QImage makeDifferenceMap(
                 std::abs(qRed(a[x]) - qRed(b[x])) +
                 std::abs(qGreen(a[x]) - qGreen(b[x])) +
                 std::abs(qBlue(a[x]) - qBlue(b[x]))
-                ) / (3.0 * 255.0);
+                ) / 3.0;
 
-            const double level = std::clamp(error * gain, 0.0, 1.0);
+            const double level = maximumError > 0.0
+                ? std::clamp(error / maximumError * gain, 0.0, 1.0)
+                                     : 0.0;
 
             const QColor color = QColor::fromHsvF(
                 (1.0 - level) * 2.0 / 3.0,
@@ -162,7 +164,7 @@ void AlgorithmPreviewRow::updateFrames() {
             const QImage comparison = differenceMapEnabled
                                           ?
                                           makeDifferenceMap(
-                                                item.frame, item.reference, differenceGain)
+                                                item.frame, item.reference, differenceGain, differenceMaximum)
                                           :
                                           makeReferenceTransition(
                                                 item.frame, item.reference, referenceOpacity);
@@ -235,9 +237,10 @@ void AlgorithmPreviewRow::setOnionSkinEnabled(bool enabled, double balance) {
     updateFrames();
 }
 
-void AlgorithmPreviewRow::setDifferenceMapEnabled(bool enabled, double gain) {
+void AlgorithmPreviewRow::setDifferenceMapEnabled(bool enabled, double gain, double maximumError) {
     differenceMapEnabled = enabled;
     differenceGain = gain;
+    differenceMaximum = maximumError;
 
     updateFrames();
 }

@@ -4,6 +4,8 @@
 #include "algorithmpreviewrow.h"
 #include "runners/riferunner.h"
 #include "videoinputdialog.h"
+#include "algorithmbenchmarkcolumn.h"
+#include "imagemetrics.h"
 
 #include <QFileDialog>
 #include <QMessageBox>
@@ -16,6 +18,7 @@
 #include <QtConcurrentRun>
 #include <QCheckBox>
 #include <cmath>
+#include <QHBoxLayout>
 
 MainWindow::MainWindow(QWidget *parent)
     : QMainWindow(parent)
@@ -24,7 +27,19 @@ MainWindow::MainWindow(QWidget *parent)
 {
     ui->setupUi(this);
 
-    //ALGORITHM
+    //BENCHMARK PAGE SETUP
+    auto *benchmarkLayout = new QHBoxLayout(ui->benchmarkPage);
+
+    blendBenchmark = new AlgorithmBenchmarkColumn(ui->benchmarkPage);
+    rifeBenchmark = new AlgorithmBenchmarkColumn(ui->benchmarkPage);
+
+    benchmarkLayout->addWidget(blendBenchmark);
+    benchmarkLayout->addWidget(rifeBenchmark);
+
+    blendBenchmark->setResults("Blend", -1.0, 0);
+    rifeBenchmark->setResults("RIFE", -1.0, 0);
+
+    //RIFE TRIGGERS SETUP
     rifeRunner = new RifeRunner(this);
 
     connect(rifeRunner, &RifeRunner::started,
@@ -45,6 +60,7 @@ MainWindow::MainWindow(QWidget *parent)
                 }
 
                 rifeRow->setFrames(rifePreviewFrames);
+                updateBenchmarkResults();
                 updateVisibleFrames();
 
                 ++rifePairIndex;
@@ -56,6 +72,22 @@ MainWindow::MainWindow(QWidget *parent)
                         runMultiplier);
                     return;
                 }
+
+                sharedDifferenceMaximum = 0.0;
+
+                for (const auto *sequence : {&previewFrames, & rifePreviewFrames}) {
+                    for (const PreviewFrame &item : *sequence) {
+                        if (item.isOriginal) {
+                            continue;
+                        }
+
+                        const double maximum = calculateMaxPixelError(item.reference, item.frame);
+
+                        sharedDifferenceMaximum = std::max(sharedDifferenceMaximum, maximum);
+                    }
+                }
+
+                applyDifferenceMapSettings();
 
                 ui->runButton->setEnabled(true);
                 ui->actionLoadFrames->setEnabled(true);
@@ -177,22 +209,13 @@ MainWindow::MainWindow(QWidget *parent)
     updateOnionSkin();
 
     //DIFFERENCE MAP SETUP
-    auto updateDifferenceMap = [this]() {
-        const bool enabled = ui->differenceMapCheckBox->isChecked();
-        const double gain = ui->differenceGainSlider->value();
-        ui->differenceGainSlider->setEnabled(enabled);
-
-        blendRow->setDifferenceMapEnabled(enabled, gain);
-        rifeRow->setDifferenceMapEnabled(enabled, gain);
-    };
-
     connect(ui->differenceMapCheckBox, &QCheckBox::toggled,
-            this, updateDifferenceMap);
+            this, &MainWindow::applyDifferenceMapSettings);
 
     connect(ui->differenceGainSlider, &QSlider::valueChanged,
-            this, updateDifferenceMap);
+            this, &MainWindow::applyDifferenceMapSettings);
 
-    updateDifferenceMap();
+    applyDifferenceMapSettings();
 
     //REFERENCE TRANSITION SETUP
     auto updateReferenceTransition = [this]() {
@@ -233,6 +256,9 @@ void MainWindow::loadFrames(){
     if (endPath.isEmpty()){
         return;
     }
+
+    blendBenchmark->setResults("Blend", -1.0, 0);
+    rifeBenchmark->setResults("RIFE", -1.0, 0);
 
     PreviewFrame newStart{};
     newStart.frame = QImage(startPath);
@@ -283,6 +309,48 @@ void MainWindow::updateVisibleFrames() {
     rifeRow->setFirstVisibleFrame(index);
 }
 
+void MainWindow::updateBenchmarkResults() {
+    auto evaluate = [](const QVector<PreviewFrame> &frames, AlgorithmBenchmarkColumn *column, const QString &name) {
+        double totalMAE = 0.0;
+        double totalSquaredError = 0.0;
+        double totalChannels = 0.0;
+        int count = 0;
+
+        for (const PreviewFrame &item : frames) {
+            if (item.isOriginal) {
+                continue;
+            }
+
+            const double mae = calculateMAE(item.reference, item.frame);
+
+            if (mae < 0.0) {
+                continue;
+            }
+
+            const double mse = calculateMSE(item.reference, item.frame);
+            const double channelCount = static_cast<double>(item.frame.width()) * item.frame.height() * 3.0;
+
+            totalMAE += mae;
+
+            //weight by image size to obtain MSE across all
+            //evaluated RGB channel values is the sequence
+            totalSquaredError += mse * channelCount;
+            totalChannels += channelCount;
+
+            count++;
+        }
+
+        const double sequenceMSE = totalChannels > 0.0
+                                                   ? totalSquaredError / totalChannels
+                                       : -1.0;
+
+        column->setResults(name, count > 0 ? totalMAE / count : -1.0, count, calculatePSNR(sequenceMSE));
+    };
+
+    evaluate(previewFrames, blendBenchmark, "Blend");
+    evaluate(rifePreviewFrames, rifeBenchmark, "RIFE");
+}
+
 void MainWindow::runExperiment() {
     if (rifeRunner->isRunning() || videoLoading) return;
 
@@ -310,6 +378,12 @@ void MainWindow::runExperiment() {
     if (rifeInputs.size() < 2) {
         return;
     }
+
+    blendBenchmark->setResults("Blend", -1.0, 0);
+    rifeBenchmark->setResults("RIFE", -1.0, 0);
+
+    sharedDifferenceMaximum = 255.0;
+    applyDifferenceMapSettings();
 
     previewFrames.clear();
     rifePreviewFrames.clear();
@@ -376,6 +450,7 @@ void MainWindow::runExperiment() {
 
     ui->contentStack->setCurrentWidget(ui->previewPage);
     configurePreviewSlider();
+    updateBenchmarkResults();
 
     rifeRunner->start(rifeInputs[0], rifeInputs[1], runMultiplier);
 }
@@ -425,6 +500,9 @@ void MainWindow::loadVideoSelection(const VideoSelection &selection) {
         endFrame.frame = QImage{};
         endFrame.isOriginal= false;
 
+        blendBenchmark->setResults("Blend", -1.0, 0);
+        rifeBenchmark->setResults("RIFE", -1.0, 0);
+
         showVideoSequence();
 
         ui->runButton->setEnabled(
@@ -466,4 +544,17 @@ void MainWindow::configurePreviewSlider() {
     ui->frameSlider->setEnabled(maximumIndex > 0);
 
     updateVisibleFrames();
+}
+
+void MainWindow::applyDifferenceMapSettings() {
+    const bool enabled = ui->differenceMapCheckBox->isChecked();
+    const double gain = ui->differenceGainSlider->value();
+
+    ui->differenceGainSlider->setEnabled(enabled);
+
+    blendRow->setDifferenceMapEnabled(enabled, gain, sharedDifferenceMaximum);
+    rifeRow->setDifferenceMapEnabled(enabled, gain, sharedDifferenceMaximum);
+
+    ui->differenceMapCheckBox->setToolTip(QString("Shared maximum pixel error: %1 / 255")
+                                              .arg(sharedDifferenceMaximum, 0, 'f', 3));
 }
