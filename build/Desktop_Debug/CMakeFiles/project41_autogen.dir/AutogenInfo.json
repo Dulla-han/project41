@@ -563,6 +563,12 @@
 			null
 		],
 		[
+			"/home/dullahan/Projects/project41/src/runners/amtrunner.h",
+			"MU",
+			"NQNMJNCMPN/moc_amtrunner.cpp",
+			null
+		],
+		[
 			"/home/dullahan/Projects/project41/src/runners/riferunner.h",
 			"MU",
 			"NQNMJNCMPN/moc_riferunner.cpp",
@@ -687,6 +693,11 @@
 		],
 		[
 			"/home/dullahan/Projects/project41/src/processing/imagemetrics.cpp",
+			"MU",
+			null
+		],
+		[
+			"/home/dullahan/Projects/project41/src/runners/amtrunner.cpp",
 			"MU",
 			null
 		],

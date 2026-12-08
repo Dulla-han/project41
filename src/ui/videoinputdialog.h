@@ -24,9 +24,9 @@ private:
     Ui::VideoInputDialog *ui;
 
     void displayFrame(const VideoFrame &frame);
-
     //loads the frame at the requested time and refreshes the preview
     void showFrameAtTime(double seconds);
+    void updateSelection();
 
     VideoReader videoReader;
 
@@ -35,9 +35,10 @@ private:
 
     QString videoPath;
 
-    void updateSelection();
-
     VideoFrame currentFrame;
+
+    //used to estimate selection memory
+    qint64 frameBytes = 0;
 };
 
 #endif // VIDEOINPUTDIALOG_H

@@ -90,6 +90,7 @@ VideoInputDialog::VideoInputDialog(QWidget *parent)
         ui->frameNumberLabel->setText("Frame: -");
         ui->nextFrameButton->setEnabled(false);
         currentFrame = VideoFrame{};
+        frameBytes = 0;
         videoPath.clear();
 
         startFrameIndex = -1;
@@ -156,6 +157,7 @@ VideoInputDialog::VideoInputDialog(QWidget *parent)
 
         //successful first frame load
         videoPath = path;
+        frameBytes = firstFrame.image.sizeInBytes();
         displayFrame(firstFrame);
 
 
@@ -193,8 +195,9 @@ VideoInputDialog::VideoInputDialog(QWidget *parent)
 
     connect(ui->useSelectionButton, &QPushButton::clicked,
             this, [this](){
-        if (videoPath.isEmpty() || startFrameIndex < 0
-            || endFrameIndex <= startFrameIndex) {
+        updateSelection();
+
+        if(!ui->useSelectionButton->isEnabled()) {
             return;
         }
 
@@ -213,6 +216,8 @@ VideoInputDialog::VideoInputDialog(QWidget *parent)
             this, [this](int milliseconds) {
         showFrameAtTime(milliseconds / 1000.0);
     });
+
+    updateSelection();
 }
 
 VideoInputDialog::~VideoInputDialog()
@@ -269,9 +274,42 @@ void VideoInputDialog::displayFrame(const VideoFrame &frame) {
 
 void VideoInputDialog::updateSelection() {
     const bool valid = startFrameIndex >= 0
-                       && endFrameIndex > startFrameIndex;
-    ui->useSelectionButton->setEnabled(valid);
+        && endFrameIndex > startFrameIndex
+        && !videoPath.isEmpty()
+        && frameBytes > 0;
+
+    ui->useSelectionButton->setEnabled(false);
     ui->keepEveryComboBox->setEnabled(valid);
+
+    if (!valid) {
+        ui->selectionInfoLabel->setText(
+            "Select Start and End frames");
+        ui->selectionInfoLabel->setStyleSheet(QString{});
+        return;
+    }
+
+    const qint64 frameCount = endFrameIndex - startFrameIndex + 1;
+    const qint64 maximumFrames = VideoFrameMemoryLimit / frameBytes;
+
+    const bool fitsMemory = frameCount <= maximumFrames;
+
+    const double estimatedMiB = static_cast<double>(frameCount) * frameBytes / (1024.0 * 1024.0);
+
+    const double limitMiB = VideoFrameMemoryLimit / (1024.0 * 1024.0);
+
+    QString message =
+        QString("Originals: %1 frames, about %2 MiB / %3 MiB")
+                          .arg(frameCount)
+                          .arg(estimatedMiB, 0, 'f', 1)
+                          .arg(limitMiB, 0, 'f', 0);
+
+    if (!fitsMemory) {
+        message += QString(" Select a shorter range, Maximum: %1 frames").arg(maximumFrames);
+    }
+
+    ui->selectionInfoLabel->setText(message);
+    ui->selectionInfoLabel->setStyleSheet(fitsMemory ? QString{} : QString("color: #c62828;"));
+    ui->useSelectionButton->setEnabled(fitsMemory);
 }
 
 

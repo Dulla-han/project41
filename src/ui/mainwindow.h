@@ -12,6 +12,7 @@
 class AlgorithmPreviewRow;
 class AlgorithmBenchmarkColumn;
 class RifeRunner;
+class AmtRunner;
 
 namespace Ui {
 class MainWindow;
@@ -39,6 +40,8 @@ private:
     void updateBenchmarkResults();
     //applies the checkbox, gain adn shared scale to preview rows
     void applyDifferenceMapSettings();
+    //enables input changes only when neither runner nor video loading is active
+    void updateExperimentControls();
 
     QVector<PreviewFrame> previewFrames;
 
@@ -55,6 +58,12 @@ private:
     RifeRunner *rifeRunner = nullptr;
     QVector<QImage> rifeInputs;
     QVector<PreviewFrame> rifePreviewFrames;
+
+    AlgorithmPreviewRow *amtRow = nullptr;
+    AlgorithmBenchmarkColumn *amtBenchmark = nullptr;
+    AmtRunner *amtRunner = nullptr;
+    QVector<PreviewFrame> amtPreviewFrames;
+    int amtPairIndex = 0;
 
     int rifePairIndex = 0;
 

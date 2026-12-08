@@ -17,7 +17,7 @@ VideoSequence loadVideoSequence(const VideoSelection &selection) {
         return sequence;
     }
 
-    constexpr qint64 memoryLimit = 256LL * 1024 * 1024;
+    constexpr qint64 memoryLimit = VideoFrameMemoryLimit;
     qint64 usedBytes = 0;
     while (true) {
         VideoFrame frame;

@@ -6,6 +6,7 @@
 #include "videoinputdialog.h"
 #include "algorithmbenchmarkcolumn.h"
 #include "imagemetrics.h"
+#include "runners/amtrunner.h"
 
 #include <QFileDialog>
 #include <QMessageBox>
@@ -32,24 +33,32 @@ MainWindow::MainWindow(QWidget *parent)
 
     blendBenchmark = new AlgorithmBenchmarkColumn(ui->benchmarkPage);
     rifeBenchmark = new AlgorithmBenchmarkColumn(ui->benchmarkPage);
+    amtBenchmark = new AlgorithmBenchmarkColumn(ui->benchmarkPage);
 
     benchmarkLayout->addWidget(blendBenchmark);
     benchmarkLayout->addWidget(rifeBenchmark);
+    benchmarkLayout->addWidget(amtBenchmark);
 
     blendBenchmark->setResults("Blend", -1.0, 0);
     rifeBenchmark->setResults("RIFE", -1.0, 0);
+    amtBenchmark->setResults("AMT", -1.0, 0);
 
-    //RIFE TRIGGERS SETUP
+    auto algorithmStarted = [this]() {
+        updateExperimentControls();
+        ui->statusbar->showMessage("INTERPOLATION running...");
+    };
+
+    auto algorithmFailed = [this](const QString &message) {
+        updateExperimentControls();
+
+        QMessageBox::warning(this, "Intepolation error :(", message);
+    };
+
+    //RIFE SETUP
     rifeRunner = new RifeRunner(this);
 
     connect(rifeRunner, &RifeRunner::started,
-            this, [this]() {
-                ui->runButton->setEnabled(false);
-                ui->actionLoadVideo->setEnabled(false);
-                ui->actionLoadFrames->setEnabled(false);
-                ui->interpolationMulComboBox->setEnabled(false);
-                ui->statusbar->showMessage("RIFE running...");
-            });
+            this, algorithmStarted);
 
     connect(rifeRunner, &RifeRunner::finished,
             this, [this](const QVector<QImage> &frames) {
@@ -73,45 +82,51 @@ MainWindow::MainWindow(QWidget *parent)
                     return;
                 }
 
-                sharedDifferenceMaximum = 0.0;
-
-                for (const auto *sequence : {&previewFrames, & rifePreviewFrames}) {
-                    for (const PreviewFrame &item : *sequence) {
-                        if (item.isOriginal) {
-                            continue;
-                        }
-
-                        const double maximum = calculateMaxPixelError(item.reference, item.frame);
-
-                        sharedDifferenceMaximum = std::max(sharedDifferenceMaximum, maximum);
-                    }
-                }
-
-                applyDifferenceMapSettings();
-
-                ui->runButton->setEnabled(true);
-                ui->actionLoadFrames->setEnabled(true);
-                ui->actionLoadVideo->setEnabled(true);
-                ui->interpolationMulComboBox->setEnabled(true);
-
+                updateExperimentControls();
                 ui->statusbar->showMessage("RIFE finished", 5000);
             });
 
     connect(rifeRunner, &RifeRunner::failed,
-            this, [this](const QString &message) {
-                ui->runButton->setEnabled(
-                    videoSequence.inputPositions.size() >= 2 ||
-                    (!startFrame.frame.isNull() && !endFrame.frame.isNull()));
-                ui->actionLoadFrames->setEnabled(true);
-                ui->actionLoadVideo->setEnabled(true);
-                ui->interpolationMulComboBox->setEnabled(true);
-                ui->statusbar->showMessage("RIFE failed", 5000);
+            this, algorithmFailed);
 
-                QMessageBox::warning(this, "RIFE", message);
-            });
+    //AMT SETUP
+    amtRunner = new AmtRunner(this);
+
+    connect(amtRunner, &AmtRunner::started,
+            this, algorithmStarted);
+
+    connect(amtRunner, &AmtRunner::finished,
+            this, [this](const QVector<QImage> &frames) {
+        const int offset = amtPairIndex * runMultiplier;
+
+        for (int step = 1; step < runMultiplier; ++step) {
+            amtPreviewFrames[offset + step].frame = frames[step];
+        }
+
+        amtRow->setFrames(amtPreviewFrames);
+        updateBenchmarkResults();
+        updateVisibleFrames();
+
+        ++amtPairIndex;
+
+        if (amtPairIndex + 1 < rifeInputs.size()) {
+            amtRunner->start(
+                rifeInputs[amtPairIndex],
+                rifeInputs[amtPairIndex + 1],
+                runMultiplier);
+            return;
+        }
+
+        updateExperimentControls();
+        ui->statusbar->showMessage("AMT finished", 5000);
+    });
+
+    connect(amtRunner, &AmtRunner::failed,
+            this, algorithmFailed);
 
     ui->algorithmPreview1->hide();
 
+    //ALGORITHM ROWS SETUP
     blendRow = new AlgorithmPreviewRow(ui->previewRowsContainer);
     blendRow->setAlgorithmName("Blend");
     blendRow->setMinimumHeight(130);
@@ -124,12 +139,19 @@ MainWindow::MainWindow(QWidget *parent)
     rifeRow->setAlgorithmName("RIFE");
     rifeRow->setMinimumHeight(130);
 
+    amtRow = new AlgorithmPreviewRow(ui->previewRowsContainer);
+    amtRow->setAlgorithmName("AMT");
+    amtRow->setMinimumHeight(130);
+    amtRow->setCaptionVisible(false);
+
     if (rowsLayout) {
         //inserts a new algorithm row to the beginning of the list
         rowsLayout->insertWidget(0, blendRow);
         blendRow->setCaptionVisible(true);
         rowsLayout->insertWidget(1, rifeRow);
         rifeRow->setCaptionVisible(false);
+        rowsLayout->insertWidget(2, amtRow);
+        amtRow->setCaptionVisible(false);
     }
 
     //SETUP INTERPOLATION MULTIPLIER COMBOBOX
@@ -155,7 +177,7 @@ MainWindow::MainWindow(QWidget *parent)
     ui->actionLoadVideo->setEnabled(true);
     connect(ui->actionLoadVideo, &QAction::triggered,
             this, [this] () {
-        if (videoLoading || rifeRunner->isRunning()) {
+        if (videoLoading || rifeRunner->isRunning() || amtRunner->isRunning()) {
             return;
         }
 
@@ -198,6 +220,7 @@ MainWindow::MainWindow(QWidget *parent)
         ui->onionSkinSlider->setEnabled(enabled);
         blendRow->setOnionSkinEnabled(enabled, balance);
         rifeRow->setOnionSkinEnabled(enabled, balance);
+        amtRow->setOnionSkinEnabled(enabled, balance);
     };
 
     connect(ui->onionSkinCheckBox, &QCheckBox::toggled,
@@ -226,6 +249,7 @@ MainWindow::MainWindow(QWidget *parent)
 
         blendRow->setReferenceEnabled(enabled, opacity);
         rifeRow->setReferenceEnabled(enabled, opacity);
+        amtRow->setReferenceEnabled(enabled, opacity);
     };
 
     connect(ui->referenceTransitionCheckBox, &QCheckBox::toggled,
@@ -259,6 +283,7 @@ void MainWindow::loadFrames(){
 
     blendBenchmark->setResults("Blend", -1.0, 0);
     rifeBenchmark->setResults("RIFE", -1.0, 0);
+    amtBenchmark->setResults("AMT", -1.0, 0);
 
     PreviewFrame newStart{};
     newStart.frame = QImage(startPath);
@@ -294,8 +319,8 @@ void MainWindow::loadFrames(){
     };
 
     blendRow->setFrames(previewFrames);
-
     rifeRow->setFrames(previewFrames);
+    amtRow->setFrames(previewFrames);
 
     configurePreviewSlider();
 
@@ -307,6 +332,7 @@ void MainWindow::updateVisibleFrames() {
 
     blendRow->setFirstVisibleFrame(index);
     rifeRow->setFirstVisibleFrame(index);
+    amtRow->setFirstVisibleFrame(index);
 }
 
 void MainWindow::updateBenchmarkResults() {
@@ -349,10 +375,28 @@ void MainWindow::updateBenchmarkResults() {
 
     evaluate(previewFrames, blendBenchmark, "Blend");
     evaluate(rifePreviewFrames, rifeBenchmark, "RIFE");
+    evaluate(amtPreviewFrames, amtBenchmark, "AMT");
+
+    //recalculate the common scale whenever either algorithm delivers results
+    sharedDifferenceMaximum = 0.0;
+
+    for (const auto *sequence : {&previewFrames, &rifePreviewFrames, &amtPreviewFrames}) {
+        for (const PreviewFrame &item : *sequence) {
+            if (item.isOriginal) {
+                continue;
+            }
+
+            sharedDifferenceMaximum = std::max(
+                sharedDifferenceMaximum,
+                calculateMaxPixelError(item.reference, item.frame));
+        }
+    }
+
+    applyDifferenceMapSettings();
 }
 
 void MainWindow::runExperiment() {
-    if (rifeRunner->isRunning() || videoLoading) return;
+    if (rifeRunner->isRunning() || amtRunner->isRunning() || videoLoading) return;
 
     runMultiplier = ui->interpolationMulComboBox->currentData().toInt();
 
@@ -381,6 +425,7 @@ void MainWindow::runExperiment() {
 
     blendBenchmark->setResults("Blend", -1.0, 0);
     rifeBenchmark->setResults("RIFE", -1.0, 0);
+    amtBenchmark->setResults("AMT", -1.0, 0);
 
     sharedDifferenceMaximum = 255.0;
     applyDifferenceMapSettings();
@@ -388,6 +433,7 @@ void MainWindow::runExperiment() {
     previewFrames.clear();
     rifePreviewFrames.clear();
     rifePairIndex = 0;
+    amtPairIndex = 0;
 
     for (qsizetype pair = 0; pair + 1 < rifeInputs.size(); ++pair) {
         const QImage &first = rifeInputs[pair];
@@ -445,18 +491,21 @@ void MainWindow::runExperiment() {
 
     previewFrames.append(PreviewFrame{rifeInputs.last(), QImage{}, true});
     rifePreviewFrames.append(PreviewFrame{rifeInputs.last(), QImage{}, true});
+    amtPreviewFrames = rifePreviewFrames;
     blendRow->setFrames(previewFrames);
     rifeRow->setFrames(rifePreviewFrames);
+    amtRow->setFrames(amtPreviewFrames);
 
     ui->contentStack->setCurrentWidget(ui->previewPage);
     configurePreviewSlider();
     updateBenchmarkResults();
 
     rifeRunner->start(rifeInputs[0], rifeInputs[1], runMultiplier);
+    amtRunner->start(rifeInputs[0], rifeInputs[1], runMultiplier);
 }
 
 void MainWindow::loadVideoSelection(const VideoSelection &selection) {
-    if (videoLoading || rifeRunner->isRunning()) {
+    if (videoLoading || rifeRunner->isRunning() || amtRunner->isRunning()) {
         return;
     }
 
@@ -502,6 +551,7 @@ void MainWindow::loadVideoSelection(const VideoSelection &selection) {
 
         blendBenchmark->setResults("Blend", -1.0, 0);
         rifeBenchmark->setResults("RIFE", -1.0, 0);
+        amtBenchmark->setResults("AMT", -1.0, 0);
 
         showVideoSequence();
 
@@ -532,6 +582,7 @@ void MainWindow::showVideoSequence() {
 
     blendRow->setFrames(previewFrames);
     rifeRow->setFrames(previewFrames);
+    amtRow->setFrames(previewFrames);
 
     configurePreviewSlider();
 }
@@ -554,7 +605,20 @@ void MainWindow::applyDifferenceMapSettings() {
 
     blendRow->setDifferenceMapEnabled(enabled, gain, sharedDifferenceMaximum);
     rifeRow->setDifferenceMapEnabled(enabled, gain, sharedDifferenceMaximum);
+    amtRow->setDifferenceMapEnabled(enabled, gain, sharedDifferenceMaximum);
 
     ui->differenceMapCheckBox->setToolTip(QString("Shared maximum pixel error: %1 / 255")
                                               .arg(sharedDifferenceMaximum, 0, 'f', 3));
+}
+
+void MainWindow::updateExperimentControls(){
+    const bool busy = videoLoading || rifeRunner->isRunning() || amtRunner->isRunning();
+    const bool hasInput = videoSequence.inputPositions.size() >= 2
+                          || (!startFrame.frame.isNull()
+                              && !endFrame.frame.isNull());
+
+    ui->runButton->setEnabled(!busy && hasInput);
+    ui->actionLoadFrames->setEnabled(!busy);
+    ui->actionLoadVideo->setEnabled(!busy);
+    ui->interpolationMulComboBox->setEnabled(!busy);
 }

@@ -15,6 +15,8 @@ project41_autogen/timestamp: \
 	/home/dullahan/Projects/project41/src/processing/blendinterpolator.h \
 	/home/dullahan/Projects/project41/src/processing/imagemetrics.cpp \
 	/home/dullahan/Projects/project41/src/processing/imagemetrics.h \
+	/home/dullahan/Projects/project41/src/runners/amtrunner.cpp \
+	/home/dullahan/Projects/project41/src/runners/amtrunner.h \
 	/home/dullahan/Projects/project41/src/runners/riferunner.cpp \
 	/home/dullahan/Projects/project41/src/runners/riferunner.h \
 	/home/dullahan/Projects/project41/src/ui/algorithmbenchmarkcolumn.cpp \

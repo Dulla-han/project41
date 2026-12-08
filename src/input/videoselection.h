@@ -7,6 +7,8 @@
 #include "videoreader.h"
 #include <QVector>
 
+inline constexpr qint64 VideoFrameMemoryLimit = 2LL * 1024 * 1024 * 1024;
+
 //describes the selected part of a source video
 struct VideoSelection {
     QString path;
